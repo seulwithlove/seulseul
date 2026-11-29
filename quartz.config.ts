@@ -1,5 +1,6 @@
 import type { QuartzConfig } from "./quartz/cfg";
 import * as Plugin from "./quartz/plugins";
+import * as Component from "./quartz/components";
 
 /**
  * Quartz 4 Configuration
@@ -21,34 +22,34 @@ const config: QuartzConfig = {
 		ignorePatterns: ["private", "templates", ".obsidian", "excalidraw/**", "temp"],
 		defaultDateType: "modified",
 		theme: {
-			fontOrigin: "local",
+			fontOrigin: "googleFonts",
 			cdnCaching: true,
 			typography: {
-				header: "Pretendard Variable",
-				body: "Pretendard Variable",
+				header: "IBM Plex Sans KR",
+				body: "IBM Plex Sans KR",
 				code: "IBM Plex Mono",
 			},
 			colors: {
 				lightMode: {
-					light: "#faf8f8",
-					lightgray: "#e5e5e5",
-					gray: "#b8b8b8",
-					darkgray: "#4e4e4e",
-					dark: "#2b2b2b",
-					secondary: "#284b63",
-					tertiary: "#84a59d",
-					highlight: "rgba(143, 159, 169, 0.15)",
+					light: "#fcfcfc",
+					lightgray: "#e6eaee",
+					gray: "#8a96a3",
+					darkgray: "#2a3540",
+					dark: "#0f1b2d",
+					secondary: "#394b70",
+					tertiary: "#6b7da6",
+					highlight: "#394b7014",
 					textHighlight: "#fff23688",
 				},
 				darkMode: {
-					light: "#161618",
-					lightgray: "#393639",
-					gray: "#646464",
-					darkgray: "#d4d4d4",
-					dark: "#ebebec",
-					secondary: "#7b97aa",
-					tertiary: "#84a59d",
-					highlight: "rgba(143, 159, 169, 0.15)",
+					light: "#14181d",
+					lightgray: "#2b333d",
+					gray: "#8a96a3",
+					darkgray: "#cfd6de",
+					dark: "#eef2f6",
+					secondary: "#b8c5e0",
+					tertiary: "#8f9fc4",
+					highlight: "#b8c5e01f",
 					textHighlight: "#b3aa0288",
 				},
 			},
@@ -60,6 +61,8 @@ const config: QuartzConfig = {
 			Plugin.CreatedModifiedDate({
 				priority: ["frontmatter", "filesystem", "git"],
 			}),
+			// 본문 변경 기준 날짜 (폴더 이동은 수정으로 치지 않음)
+			Plugin.ContentDates(),
 			Plugin.SyntaxHighlighting({
 				theme: {
 					light: "github-light",
@@ -79,7 +82,8 @@ const config: QuartzConfig = {
 			Plugin.AliasRedirects(),
 			Plugin.ComponentResources(),
 			Plugin.ContentPage(),
-			Plugin.FolderPage(),
+			// 분야 폴더 → 키워드 필터, projects/ → 프로젝트 카드 (components/pages/SiteFolderContent.tsx)
+			Plugin.FolderPage({ pageBody: Component.SiteFolderContent() }),
 			Plugin.TagPage(),
 			Plugin.ContentIndex({
 				enableSiteMap: true,
