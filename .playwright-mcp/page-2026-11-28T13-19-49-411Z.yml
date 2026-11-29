@@ -1,0 +1,467 @@
+- generic [ref=f11e1]:
+  - generic [ref=f11e3]:
+    - generic [ref=f11e4]:
+      - heading [level=2] [ref=f11e5]:
+        - link "seulseul" [ref=f11e6] [cursor=pointer]:
+          - /url: ..
+      - generic [ref=f11e7]:
+        - button [ref=f11e10] [cursor=pointer]:
+          - paragraph [ref=f11e11]: Search
+          - img "Search" [ref=f11e12]
+        - button [ref=f11e17] [cursor=pointer]:
+          - img "Dark mode" [ref=f11e18]
+      - generic [ref=f11e25]:
+        - button [expanded] [ref=f11e26] [cursor=pointer]:
+          - heading "Explorer" [level=2] [ref=f11e27]
+        - list [ref=f11e30]:
+          - listitem [ref=f11e198]:
+            - generic [ref=f11e199]:
+              - img [ref=f11e200] [cursor=pointer]
+              - button "dev" [ref=f11e202] [cursor=pointer]
+            - list [ref=f11e204]:
+              - listitem [ref=f11e205]:
+                - link "Auth.js" [ref=f11e206] [cursor=pointer]:
+                  - /url: ../dev/auth-js
+              - listitem [ref=f11e207]:
+                - link "Computer Science" [ref=f11e208] [cursor=pointer]:
+                  - /url: ../dev/cs-study-hongong
+              - listitem [ref=f11e209]:
+                - link "CPU 작동원리" [ref=f11e210] [cursor=pointer]:
+                  - /url: ../dev/cpu-how-does-a-cpu-work
+              - listitem [ref=f11e211]:
+                - link "CRUD 에서 중요한 포인트는 뭘까?" [ref=f11e212] [cursor=pointer]:
+                  - /url: ../dev/crud
+              - listitem [ref=f11e213]:
+                - link "headers was called outside a request scope" [ref=f11e214] [cursor=pointer]:
+                  - /url: ../dev/nextauth-server-action
+              - listitem [ref=f11e215]:
+                - link "Next.js" [ref=f11e216] [cursor=pointer]:
+                  - /url: ../dev/nextjs
+              - listitem [ref=f11e217]:
+                - link "Next.js Learn" [ref=f11e218] [cursor=pointer]:
+                  - /url: ../dev/nextjs-learn
+              - listitem [ref=f11e219]:
+                - link "Next.js Server Action" [ref=f11e220] [cursor=pointer]:
+                  - /url: ../dev/nextjs-server-action
+              - listitem [ref=f11e221]:
+                - link "nextjs-runtime" [ref=f11e222] [cursor=pointer]:
+                  - /url: ../dev/nextjs-runtime
+              - listitem [ref=f11e223]:
+                - link "React" [ref=f11e224] [cursor=pointer]:
+                  - /url: ../dev/react
+              - listitem [ref=f11e225]:
+                - link "React Foundations" [ref=f11e226] [cursor=pointer]:
+                  - /url: ../dev/react-foundation-course
+              - listitem [ref=f11e227]:
+                - link "React hooks" [ref=f11e228] [cursor=pointer]:
+                  - /url: ../dev/react-hooks
+              - listitem [ref=f11e229]:
+                - link "React lifecycle" [ref=f11e230] [cursor=pointer]:
+                  - /url: ../dev/react-lifecycle
+              - listitem [ref=f11e231]:
+                - 'link "Type error : delete vs deleteMany" [ref=f11e232] [cursor=pointer]':
+                  - /url: ../dev/prisma-type-error
+              - listitem [ref=f11e233]:
+                - link "TypeScript" [ref=f11e234] [cursor=pointer]:
+                  - /url: ../dev/typescript
+              - listitem [ref=f11e235]:
+                - link "Vercel로 프로젝트 배포 중 생긴 에러상황들" [ref=f11e236] [cursor=pointer]:
+                  - /url: ../dev/vercel-deploy-nextjs
+              - listitem [ref=f11e237]:
+                - link "데이터 data" [ref=f11e238] [cursor=pointer]:
+                  - /url: ../dev/data
+              - listitem [ref=f11e239]:
+                - link "명령어 Instruction" [ref=f11e240] [cursor=pointer]:
+                  - /url: ../dev/instruction
+              - listitem [ref=f11e241]:
+                - link "브라우저 렌더링 파이프" [ref=f11e242] [cursor=pointer]:
+                  - /url: ../dev/browser-rendering-pipe
+              - listitem [ref=f11e243]:
+                - link "컴퓨터 구조" [ref=f11e244] [cursor=pointer]:
+                  - /url: ../dev/computer-architecture
+          - listitem [ref=f11e245]:
+            - generic [ref=f11e246]:
+              - img [ref=f11e247] [cursor=pointer]
+              - button "ai-ethics" [ref=f11e249] [cursor=pointer]
+            - generic:
+              - list:
+                - listitem [ref=f11e250]:
+                  - 'link "AI Ethics Study Note #1 - 외로움과 챗봇" [ref=f11e251] [cursor=pointer]':
+                    - /url: ../ai-ethics/ai-is-about-to-solve-loneliness
+                - listitem [ref=f11e252]:
+                  - link "시민사회 생성형 AI 가이드 워크숍" [ref=f11e253] [cursor=pointer]:
+                    - /url: ../ai-ethics/workshop-genai-for-civic
+          - listitem [ref=f11e254]:
+            - generic [ref=f11e255]:
+              - img [ref=f11e256] [cursor=pointer]
+              - button "startup" [ref=f11e258] [cursor=pointer]
+            - list [ref=f11e260]:
+              - listitem [ref=f11e261]:
+                - link "멘탈케어 스타트업 이야기" [ref=f11e262] [cursor=pointer]:
+                  - /url: ../startup/orwellhealth-casestudy
+              - listitem [ref=f11e263]:
+                - link "바이브코딩 - 조승래 대표" [ref=f11e264] [cursor=pointer]:
+                  - /url: ../startup/vibecoding-indielabs-seminar
+          - listitem [ref=f11e265]:
+            - generic [ref=f11e266]:
+              - img [ref=f11e267] [cursor=pointer]
+              - button "essay" [active] [ref=f11e269] [cursor=pointer]
+            - generic:
+              - list:
+                - listitem [ref=f11e270]:
+                  - link "meet me - <2025 OFF THE RECORD> 전시 회고" [ref=f11e271] [cursor=pointer]:
+                    - /url: ../essay/meetme-offtherecord-2025
+                - listitem [ref=f11e272]:
+                  - link "개발 영어 표현 공부" [ref=f11e273] [cursor=pointer]:
+                    - /url: ../essay/dev-english
+                - listitem [ref=f11e274]:
+                  - link "공부가 되는 글쓰기 쓰기는 배움의 도구다" [ref=f11e275] [cursor=pointer]:
+                    - /url: ../essay/writing-to-learn
+                - listitem [ref=f11e276]:
+                  - link "그냥 안아볼 것" [ref=f11e277] [cursor=pointer]:
+                    - /url: ../essay/30mins-writing-01
+                - listitem [ref=f11e278]:
+                  - link "롱블랙" [ref=f11e279] [cursor=pointer]:
+                    - /url: ../essay/longblack
+                - listitem [ref=f11e280]:
+                  - link "인스피아 - 진짜로 필터버블이 문제인가?" [ref=f11e281] [cursor=pointer]:
+                    - /url: ../essay/inspia-filterbuble
+          - listitem [ref=f11e282]:
+            - generic [ref=f11e283]:
+              - img [ref=f11e284] [cursor=pointer]
+              - button "projects" [ref=f11e286] [cursor=pointer]
+            - generic:
+              - list:
+                - listitem [ref=f11e287]:
+                  - link "kniitter" [ref=f11e288] [cursor=pointer]:
+                    - /url: ../projects/kniitter
+                - listitem [ref=f11e289]:
+                  - link "Shadowpins [K-다크맵 투어]" [ref=f11e290] [cursor=pointer]:
+                    - /url: ../projects/k-darkmap-tour
+                - listitem [ref=f11e291]:
+                  - link "Social Bookmark Application" [ref=f11e292] [cursor=pointer]:
+                    - /url: ../projects/social-bookmark
+                - listitem [ref=f11e293]:
+                  - link "포근한 집 Cozy House" [ref=f11e294] [cursor=pointer]:
+                    - /url: ../projects/cozy-house
+          - listitem [ref=f11e31]
+    - generic [ref=f11e127]:
+      - generic [ref=f11e129]:
+        - navigation "breadcrumbs" [ref=f11e295]:
+          - generic [ref=f11e296]:
+            - link "Home" [ref=f11e297] [cursor=pointer]:
+              - /url: /
+            - paragraph [ref=f11e298]: ❯
+          - link "dev" [ref=f11e300] [cursor=pointer]:
+            - /url: /dev/
+        - heading "dev" [level=1] [ref=f11e301]
+        - paragraph [ref=f11e302]:
+          - generic [ref=f11e303]:
+            - text: "updated:"
+            - time [ref=f11e304]: 28 Nov 2026
+            - text: ","
+          - text: 1 min read
+      - generic [ref=f11e305]:
+        - article [ref=f11e306]:
+          - paragraph [ref=f11e307]: 개발하며 공부한 기록입니다. 키워드를 눌러 골라 볼 수 있어요.
+        - generic [ref=f11e308]:
+          - group "키워드" [ref=f11e309]:
+            - button "전체 20" [pressed] [ref=f11e310] [cursor=pointer]:
+              - text: 전체
+              - generic [ref=f11e311]: "20"
+            - button "React 6" [ref=f11e312] [cursor=pointer]:
+              - text: React
+              - generic [ref=f11e313]: "6"
+            - button "Next.js 5" [ref=f11e314] [cursor=pointer]:
+              - text: Next.js
+              - generic [ref=f11e315]: "5"
+            - button "TypeScript 2" [ref=f11e316] [cursor=pointer]:
+              - text: TypeScript
+              - generic [ref=f11e317]: "2"
+            - button "Backend 6" [ref=f11e318] [cursor=pointer]:
+              - text: Backend
+              - generic [ref=f11e319]: "6"
+            - button "Frontend 2" [ref=f11e320] [cursor=pointer]:
+              - text: Frontend
+              - generic [ref=f11e321]: "2"
+            - button "CS 5" [ref=f11e322] [cursor=pointer]:
+              - text: CS
+              - generic [ref=f11e323]: "5"
+            - button "트러블슈팅 3" [ref=f11e324] [cursor=pointer]:
+              - text: 트러블슈팅
+              - generic [ref=f11e325]: "3"
+            - button "공부노트 20" [ref=f11e326] [cursor=pointer]:
+              - text: 공부노트
+              - generic [ref=f11e327]: "20"
+          - paragraph [ref=f11e328]: 20 / 20
+        - list [ref=f11e329]:
+          - listitem [ref=f11e330]:
+            - generic [ref=f11e331]:
+              - paragraph [ref=f11e332]:
+                - time [ref=f11e333]: 23 May 2026
+              - heading [level=3] [ref=f11e335]:
+                - link "Auth.js" [ref=f11e336] [cursor=pointer]:
+                  - /url: /dev/auth-js
+              - list [ref=f11e337]:
+                - listitem [ref=f11e338]:
+                  - button "Backend" [ref=f11e339] [cursor=pointer]
+                - listitem [ref=f11e340]:
+                  - button "공부노트" [ref=f11e341] [cursor=pointer]
+          - listitem [ref=f11e342]:
+            - generic [ref=f11e343]:
+              - paragraph [ref=f11e344]:
+                - time [ref=f11e345]: 23 May 2026
+              - heading [level=3] [ref=f11e347]:
+                - link "브라우저 렌더링 파이프" [ref=f11e348] [cursor=pointer]:
+                  - /url: /dev/browser-rendering-pipe
+              - list [ref=f11e349]:
+                - listitem [ref=f11e350]:
+                  - button "Frontend" [ref=f11e351] [cursor=pointer]
+                - listitem [ref=f11e352]:
+                  - button "공부노트" [ref=f11e353] [cursor=pointer]
+          - listitem [ref=f11e354]:
+            - generic [ref=f11e355]:
+              - paragraph [ref=f11e356]:
+                - time [ref=f11e357]: 23 May 2026
+              - heading [level=3] [ref=f11e359]:
+                - link "CPU 작동원리" [ref=f11e360] [cursor=pointer]:
+                  - /url: /dev/cpu-how-does-a-cpu-work
+              - list [ref=f11e361]:
+                - listitem [ref=f11e362]:
+                  - button "CS" [ref=f11e363] [cursor=pointer]
+                - listitem [ref=f11e364]:
+                  - button "공부노트" [ref=f11e365] [cursor=pointer]
+          - listitem [ref=f11e366]:
+            - generic [ref=f11e367]:
+              - paragraph [ref=f11e368]:
+                - time [ref=f11e369]: 23 May 2026
+              - heading [level=3] [ref=f11e371]:
+                - link "Computer Science" [ref=f11e372] [cursor=pointer]:
+                  - /url: /dev/cs-study-hongong
+              - list [ref=f11e373]:
+                - listitem [ref=f11e374]:
+                  - button "CS" [ref=f11e375] [cursor=pointer]
+                - listitem [ref=f11e376]:
+                  - button "공부노트" [ref=f11e377] [cursor=pointer]
+          - listitem [ref=f11e378]:
+            - generic [ref=f11e379]:
+              - paragraph [ref=f11e380]:
+                - time [ref=f11e381]: 23 May 2026
+              - heading [level=3] [ref=f11e383]:
+                - link "컴퓨터 구조" [ref=f11e384] [cursor=pointer]:
+                  - /url: /dev/computer-architecture
+              - list [ref=f11e385]:
+                - listitem [ref=f11e386]:
+                  - button "CS" [ref=f11e387] [cursor=pointer]
+                - listitem [ref=f11e388]:
+                  - button "공부노트" [ref=f11e389] [cursor=pointer]
+          - listitem [ref=f11e390]:
+            - generic [ref=f11e391]:
+              - paragraph [ref=f11e392]:
+                - time [ref=f11e393]: 23 May 2026
+              - heading [level=3] [ref=f11e395]:
+                - link "명령어 Instruction" [ref=f11e396] [cursor=pointer]:
+                  - /url: /dev/instruction
+              - list [ref=f11e397]:
+                - listitem [ref=f11e398]:
+                  - button "CS" [ref=f11e399] [cursor=pointer]
+                - listitem [ref=f11e400]:
+                  - button "공부노트" [ref=f11e401] [cursor=pointer]
+          - listitem [ref=f11e402]:
+            - generic [ref=f11e403]:
+              - paragraph [ref=f11e404]:
+                - time [ref=f11e405]: 23 May 2026
+              - heading [level=3] [ref=f11e407]:
+                - link "Next.js Server Action" [ref=f11e408] [cursor=pointer]:
+                  - /url: /dev/nextjs-server-action
+              - list [ref=f11e409]:
+                - listitem [ref=f11e410]:
+                  - button "React" [ref=f11e411] [cursor=pointer]
+                - listitem [ref=f11e412]:
+                  - button "Next.js" [ref=f11e413] [cursor=pointer]
+                - listitem [ref=f11e414]:
+                  - button "공부노트" [ref=f11e415] [cursor=pointer]
+          - listitem [ref=f11e416]:
+            - generic [ref=f11e417]:
+              - paragraph [ref=f11e418]:
+                - time [ref=f11e419]: 23 May 2026
+              - heading [level=3] [ref=f11e421]:
+                - link "React Foundations" [ref=f11e422] [cursor=pointer]:
+                  - /url: /dev/react-foundation-course
+              - list [ref=f11e423]:
+                - listitem [ref=f11e424]:
+                  - button "React" [ref=f11e425] [cursor=pointer]
+                - listitem [ref=f11e426]:
+                  - button "Frontend" [ref=f11e427] [cursor=pointer]
+                - listitem [ref=f11e428]:
+                  - button "공부노트" [ref=f11e429] [cursor=pointer]
+          - listitem [ref=f11e430]:
+            - generic [ref=f11e431]:
+              - paragraph [ref=f11e432]:
+                - time [ref=f11e433]: 23 May 2026
+              - heading [level=3] [ref=f11e435]:
+                - link "React" [ref=f11e436] [cursor=pointer]:
+                  - /url: /dev/react
+              - list [ref=f11e437]:
+                - listitem [ref=f11e438]:
+                  - button "React" [ref=f11e439] [cursor=pointer]
+                - listitem [ref=f11e440]:
+                  - button "공부노트" [ref=f11e441] [cursor=pointer]
+          - listitem [ref=f11e442]:
+            - generic [ref=f11e443]:
+              - paragraph [ref=f11e444]:
+                - time [ref=f11e445]: 23 May 2026
+              - heading [level=3] [ref=f11e447]:
+                - link "TypeScript" [ref=f11e448] [cursor=pointer]:
+                  - /url: /dev/typescript
+              - list [ref=f11e449]:
+                - listitem [ref=f11e450]:
+                  - button "TypeScript" [ref=f11e451] [cursor=pointer]
+                - listitem [ref=f11e452]:
+                  - button "공부노트" [ref=f11e453] [cursor=pointer]
+          - listitem [ref=f11e454]:
+            - generic [ref=f11e455]:
+              - paragraph [ref=f11e456]:
+                - time [ref=f11e457]: 23 May 2026
+              - heading [level=3] [ref=f11e459]:
+                - link "CRUD 에서 중요한 포인트는 뭘까?" [ref=f11e460] [cursor=pointer]:
+                  - /url: /dev/crud
+              - list [ref=f11e461]:
+                - listitem [ref=f11e462]:
+                  - button "Backend" [ref=f11e463] [cursor=pointer]
+                - listitem [ref=f11e464]:
+                  - button "공부노트" [ref=f11e465] [cursor=pointer]
+          - listitem [ref=f11e466]:
+            - generic [ref=f11e467]:
+              - paragraph [ref=f11e468]:
+                - time [ref=f11e469]: 23 May 2026
+              - heading [level=3] [ref=f11e471]:
+                - link "headers was called outside a request scope" [ref=f11e472] [cursor=pointer]:
+                  - /url: /dev/nextauth-server-action
+              - list [ref=f11e473]:
+                - listitem [ref=f11e474]:
+                  - button "Next.js" [ref=f11e475] [cursor=pointer]
+                - listitem [ref=f11e476]:
+                  - button "Backend" [ref=f11e477] [cursor=pointer]
+                - listitem [ref=f11e478]:
+                  - button "트러블슈팅" [ref=f11e479] [cursor=pointer]
+                - listitem [ref=f11e480]:
+                  - button "공부노트" [ref=f11e481] [cursor=pointer]
+          - listitem [ref=f11e482]:
+            - generic [ref=f11e483]:
+              - paragraph [ref=f11e484]:
+                - time [ref=f11e485]: 23 May 2026
+              - heading [level=3] [ref=f11e487]:
+                - 'link "Type error : delete vs deleteMany" [ref=f11e488] [cursor=pointer]':
+                  - /url: /dev/prisma-type-error
+              - list [ref=f11e489]:
+                - listitem [ref=f11e490]:
+                  - button "TypeScript" [ref=f11e491] [cursor=pointer]
+                - listitem [ref=f11e492]:
+                  - button "Backend" [ref=f11e493] [cursor=pointer]
+                - listitem [ref=f11e494]:
+                  - button "트러블슈팅" [ref=f11e495] [cursor=pointer]
+                - listitem [ref=f11e496]:
+                  - button "공부노트" [ref=f11e497] [cursor=pointer]
+          - listitem [ref=f11e498]:
+            - generic [ref=f11e499]:
+              - paragraph [ref=f11e500]:
+                - time [ref=f11e501]: 12 Mar 2026
+              - heading [level=3] [ref=f11e503]:
+                - link "Vercel로 프로젝트 배포 중 생긴 에러상황들" [ref=f11e504] [cursor=pointer]:
+                  - /url: /dev/vercel-deploy-nextjs
+              - list [ref=f11e505]:
+                - listitem [ref=f11e506]:
+                  - button "Next.js" [ref=f11e507] [cursor=pointer]
+                - listitem [ref=f11e508]:
+                  - button "Backend" [ref=f11e509] [cursor=pointer]
+                - listitem [ref=f11e510]:
+                  - button "트러블슈팅" [ref=f11e511] [cursor=pointer]
+                - listitem [ref=f11e512]:
+                  - button "공부노트" [ref=f11e513] [cursor=pointer]
+          - listitem [ref=f11e514]:
+            - generic [ref=f11e515]:
+              - paragraph [ref=f11e516]:
+                - time [ref=f11e517]: 30 Nov 2025
+              - heading [level=3] [ref=f11e519]:
+                - link "Next.js Learn" [ref=f11e520] [cursor=pointer]:
+                  - /url: /dev/nextjs-learn
+              - list [ref=f11e521]:
+                - listitem [ref=f11e522]:
+                  - button "공부노트" [ref=f11e523] [cursor=pointer]
+          - listitem [ref=f11e524]:
+            - generic [ref=f11e525]:
+              - paragraph [ref=f11e526]:
+                - time [ref=f11e527]: 14 Oct 2025
+              - heading [level=3] [ref=f11e529]:
+                - link "데이터 data" [ref=f11e530] [cursor=pointer]:
+                  - /url: /dev/data
+              - list [ref=f11e531]:
+                - listitem [ref=f11e532]:
+                  - button "CS" [ref=f11e533] [cursor=pointer]
+                - listitem [ref=f11e534]:
+                  - button "공부노트" [ref=f11e535] [cursor=pointer]
+          - listitem [ref=f11e536]:
+            - generic [ref=f11e537]:
+              - paragraph [ref=f11e538]:
+                - time [ref=f11e539]: 14 Oct 2025
+              - heading [level=3] [ref=f11e541]:
+                - link "nextjs-runtime" [ref=f11e542] [cursor=pointer]:
+                  - /url: /dev/nextjs-runtime
+              - list [ref=f11e543]:
+                - listitem [ref=f11e544]:
+                  - button "Next.js" [ref=f11e545] [cursor=pointer]
+                - listitem [ref=f11e546]:
+                  - button "Backend" [ref=f11e547] [cursor=pointer]
+                - listitem [ref=f11e548]:
+                  - button "공부노트" [ref=f11e549] [cursor=pointer]
+          - listitem [ref=f11e550]:
+            - generic [ref=f11e551]:
+              - paragraph [ref=f11e552]:
+                - time [ref=f11e553]: 11 Oct 2025
+              - heading [level=3] [ref=f11e555]:
+                - link "React hooks" [ref=f11e556] [cursor=pointer]:
+                  - /url: /dev/react-hooks
+              - list [ref=f11e557]:
+                - listitem [ref=f11e558]:
+                  - button "React" [ref=f11e559] [cursor=pointer]
+                - listitem [ref=f11e560]:
+                  - button "공부노트" [ref=f11e561] [cursor=pointer]
+          - listitem [ref=f11e562]:
+            - generic [ref=f11e563]:
+              - paragraph [ref=f11e564]:
+                - time [ref=f11e565]: 10 Oct 2025
+              - heading [level=3] [ref=f11e567]:
+                - link "Next.js" [ref=f11e568] [cursor=pointer]:
+                  - /url: /dev/nextjs
+              - list [ref=f11e569]:
+                - listitem [ref=f11e570]:
+                  - button "React" [ref=f11e571] [cursor=pointer]
+                - listitem [ref=f11e572]:
+                  - button "Next.js" [ref=f11e573] [cursor=pointer]
+                - listitem [ref=f11e574]:
+                  - button "공부노트" [ref=f11e575] [cursor=pointer]
+          - listitem [ref=f11e576]:
+            - generic [ref=f11e577]:
+              - paragraph [ref=f11e578]:
+                - time [ref=f11e579]: 10 Oct 2025
+              - heading [level=3] [ref=f11e581]:
+                - link "React lifecycle" [ref=f11e582] [cursor=pointer]:
+                  - /url: /dev/react-lifecycle
+              - list [ref=f11e583]:
+                - listitem [ref=f11e584]:
+                  - button "React" [ref=f11e585] [cursor=pointer]
+                - listitem [ref=f11e586]:
+                  - button "공부노트" [ref=f11e587] [cursor=pointer]
+      - separator [ref=f11e136]
+    - contentinfo [ref=f11e190]:
+      - paragraph [ref=f11e191]:
+        - text: Created with
+        - link "Quartz v4.5.1" [ref=f11e192] [cursor=pointer]:
+          - /url: https://quartz.jzhao.xyz/
+        - text: © 2026
+      - list [ref=f11e193]:
+        - listitem [ref=f11e194]:
+          - link "GitHub" [ref=f11e195] [cursor=pointer]:
+            - /url: https://github.com/seulwithlove
+  - generic [ref=f11e588]: dev

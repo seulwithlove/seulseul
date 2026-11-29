@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./node_modules/**)",
+      "Read(./public/**)",
+      "Read(./.quartz-cache/**)",
+      "Read(./content/attachments/**)",
+      "Read(./package-lock.json)"
+    ]
+  },
+  "enabledPlugins": {
+    "korean-law@korean-law-marketplace": false,
+    "playwright@anthropic-plugin-directory": false
+  }
+}

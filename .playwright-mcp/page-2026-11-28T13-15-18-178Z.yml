@@ -1,0 +1,230 @@
+- generic [ref=f7e3]:
+  - generic [ref=f7e4]:
+    - heading [level=2] [ref=f7e5]:
+      - link "seulseul" [ref=f7e6] [cursor=pointer]:
+        - /url: .
+    - generic [ref=f7e7]:
+      - button [ref=f7e10] [cursor=pointer]:
+        - paragraph [ref=f7e11]: Search
+        - img "Search" [ref=f7e12]
+      - button [ref=f7e17] [cursor=pointer]:
+        - img "Dark mode" [ref=f7e18]
+      - button [ref=f7e21] [cursor=pointer]:
+        - img "Reader mode" [ref=f7e22]
+    - generic [ref=f7e25]:
+      - button [expanded] [ref=f7e26] [cursor=pointer]:
+        - heading "Explorer" [level=2] [ref=f7e27]
+      - list [ref=f7e30]:
+        - listitem [ref=f7e31]:
+          - generic [ref=f7e32]:
+            - img [ref=f7e33] [cursor=pointer]
+            - link "dev" [ref=f7e35] [cursor=pointer]:
+              - /url: ./dev/
+          - generic:
+            - list:
+              - listitem [ref=f7e36]:
+                - link "Auth.js" [ref=f7e37] [cursor=pointer]:
+                  - /url: ./dev/auth-js
+              - listitem [ref=f7e38]:
+                - link "Computer Science" [ref=f7e39] [cursor=pointer]:
+                  - /url: ./dev/cs-study-hongong
+              - listitem [ref=f7e40]:
+                - link "CPU 작동원리" [ref=f7e41] [cursor=pointer]:
+                  - /url: ./dev/cpu-how-does-a-cpu-work
+              - listitem [ref=f7e42]:
+                - link "CRUD 에서 중요한 포인트는 뭘까?" [ref=f7e43] [cursor=pointer]:
+                  - /url: ./dev/crud
+              - listitem [ref=f7e44]:
+                - link "headers was called outside a request scope" [ref=f7e45] [cursor=pointer]:
+                  - /url: ./dev/nextauth-server-action
+              - listitem [ref=f7e46]:
+                - link "Next.js" [ref=f7e47] [cursor=pointer]:
+                  - /url: ./dev/nextjs
+              - listitem [ref=f7e48]:
+                - link "Next.js Learn" [ref=f7e49] [cursor=pointer]:
+                  - /url: ./dev/nextjs-learn
+              - listitem [ref=f7e50]:
+                - link "Next.js Server Action" [ref=f7e51] [cursor=pointer]:
+                  - /url: ./dev/nextjs-server-action
+              - listitem [ref=f7e52]:
+                - link "nextjs-runtime" [ref=f7e53] [cursor=pointer]:
+                  - /url: ./dev/nextjs-runtime
+              - listitem [ref=f7e54]:
+                - link "React" [ref=f7e55] [cursor=pointer]:
+                  - /url: ./dev/react
+              - listitem [ref=f7e56]:
+                - link "React Foundations" [ref=f7e57] [cursor=pointer]:
+                  - /url: ./dev/react-foundation-course
+              - listitem [ref=f7e58]:
+                - link "React hooks" [ref=f7e59] [cursor=pointer]:
+                  - /url: ./dev/react-hooks
+              - listitem [ref=f7e60]:
+                - link "React lifecycle" [ref=f7e61] [cursor=pointer]:
+                  - /url: ./dev/react-lifecycle
+              - listitem [ref=f7e62]:
+                - 'link "Type error : delete vs deleteMany" [ref=f7e63] [cursor=pointer]':
+                  - /url: ./dev/prisma-type-error
+              - listitem [ref=f7e64]:
+                - link "TypeScript" [ref=f7e65] [cursor=pointer]:
+                  - /url: ./dev/typescript
+              - listitem [ref=f7e66]:
+                - link "Vercel로 프로젝트 배포 중 생긴 에러상황들" [ref=f7e67] [cursor=pointer]:
+                  - /url: ./dev/vercel-deploy-nextjs
+              - listitem [ref=f7e68]:
+                - link "데이터 data" [ref=f7e69] [cursor=pointer]:
+                  - /url: ./dev/data
+              - listitem [ref=f7e70]:
+                - link "명령어 Instruction" [ref=f7e71] [cursor=pointer]:
+                  - /url: ./dev/instruction
+              - listitem [ref=f7e72]:
+                - link "브라우저 렌더링 파이프" [ref=f7e73] [cursor=pointer]:
+                  - /url: ./dev/browser-rendering-pipe
+              - listitem [ref=f7e74]:
+                - link "컴퓨터 구조" [ref=f7e75] [cursor=pointer]:
+                  - /url: ./dev/computer-architecture
+        - listitem [ref=f7e76]:
+          - generic [ref=f7e77]:
+            - img [ref=f7e78] [cursor=pointer]
+            - link "ai-ethics" [ref=f7e80] [cursor=pointer]:
+              - /url: ./ai-ethics/
+          - generic:
+            - list:
+              - listitem [ref=f7e81]:
+                - 'link "AI Ethics Study Note #1 - 외로움과 챗봇" [ref=f7e82] [cursor=pointer]':
+                  - /url: ./ai-ethics/ai-is-about-to-solve-loneliness
+              - listitem [ref=f7e83]:
+                - link "시민사회 생성형 AI 가이드 워크숍" [ref=f7e84] [cursor=pointer]:
+                  - /url: ./ai-ethics/workshop-genai-for-civic
+        - listitem [ref=f7e85]:
+          - generic [ref=f7e86]:
+            - img [ref=f7e87] [cursor=pointer]
+            - link "startup" [ref=f7e89] [cursor=pointer]:
+              - /url: ./startup/
+          - generic:
+            - list:
+              - listitem [ref=f7e90]:
+                - link "멘탈케어 스타트업 이야기" [ref=f7e91] [cursor=pointer]:
+                  - /url: ./startup/orwellhealth-casestudy
+              - listitem [ref=f7e92]:
+                - link "바이브코딩 - 조승래 대표" [ref=f7e93] [cursor=pointer]:
+                  - /url: ./startup/vibecoding-indielabs-seminar
+        - listitem [ref=f7e94]:
+          - generic [ref=f7e95]:
+            - img [ref=f7e96] [cursor=pointer]
+            - link "essay" [ref=f7e98] [cursor=pointer]:
+              - /url: ./essay/
+          - generic:
+            - list:
+              - listitem [ref=f7e99]:
+                - link "meet me - <2025 OFF THE RECORD> 전시 회고" [ref=f7e100] [cursor=pointer]:
+                  - /url: ./essay/meetme-offtherecord-2025
+              - listitem [ref=f7e101]:
+                - link "개발 영어 표현 공부" [ref=f7e102] [cursor=pointer]:
+                  - /url: ./essay/dev-english
+              - listitem [ref=f7e103]:
+                - link "공부가 되는 글쓰기 쓰기는 배움의 도구다" [ref=f7e104] [cursor=pointer]:
+                  - /url: ./essay/writing-to-learn
+              - listitem [ref=f7e105]:
+                - link "그냥 안아볼 것" [ref=f7e106] [cursor=pointer]:
+                  - /url: ./essay/30mins-writing-01
+              - listitem [ref=f7e107]:
+                - link "롱블랙" [ref=f7e108] [cursor=pointer]:
+                  - /url: ./essay/longblack
+              - listitem [ref=f7e109]:
+                - link "인스피아 - 진짜로 필터버블이 문제인가?" [ref=f7e110] [cursor=pointer]:
+                  - /url: ./essay/inspia-filterbuble
+        - listitem [ref=f7e111]:
+          - generic [ref=f7e112]:
+            - img [ref=f7e113] [cursor=pointer]
+            - link "projects" [ref=f7e115] [cursor=pointer]:
+              - /url: ./projects/
+          - generic:
+            - list:
+              - listitem [ref=f7e116]:
+                - link "kniitter" [ref=f7e117] [cursor=pointer]:
+                  - /url: ./projects/kniitter
+              - listitem [ref=f7e118]:
+                - link "Shadowpins [K-다크맵 투어]" [ref=f7e119] [cursor=pointer]:
+                  - /url: ./projects/k-darkmap-tour
+              - listitem [ref=f7e120]:
+                - link "Social Bookmark Application" [ref=f7e121] [cursor=pointer]:
+                  - /url: ./projects/social-bookmark
+              - listitem [ref=f7e122]:
+                - link "포근한 집 Cozy House" [ref=f7e123] [cursor=pointer]:
+                  - /url: ./projects/cozy-house
+        - listitem [ref=f7e124]
+  - generic [ref=f7e125]:
+    - generic [ref=f7e127]:
+      - heading "Welcome to Seulseul" [level=1] [ref=f7e128]
+      - paragraph [ref=f7e129]:
+        - generic [ref=f7e130]:
+          - text: "updated:"
+          - time [ref=f7e131]: 27 Oct 2026
+          - text: ","
+        - text: 1 min read
+    - article [ref=f7e132]:
+      - paragraph [ref=f7e133]: Hello.o Let’s do seulseul!
+    - separator [ref=f7e134]
+    - generic [ref=f7e136]:
+      - heading "Recent posts" [level=2] [ref=f7e137]
+      - list [ref=f7e138]:
+        - listitem [ref=f7e139]:
+          - generic [ref=f7e140]:
+            - paragraph [ref=f7e141]:
+              - time [ref=f7e142]: 07 Sept 2026
+            - heading [level=3] [ref=f7e144]:
+              - link "그냥 안아볼 것" [ref=f7e145] [cursor=pointer]:
+                - /url: ./essay/30mins-writing-01
+        - listitem [ref=f7e146]:
+          - generic [ref=f7e147]:
+            - paragraph [ref=f7e148]:
+              - time [ref=f7e149]: 23 May 2026
+            - heading [level=3] [ref=f7e151]:
+              - link "Auth.js" [ref=f7e152] [cursor=pointer]:
+                - /url: ./dev/auth-js
+        - listitem [ref=f7e153]:
+          - generic [ref=f7e154]:
+            - paragraph [ref=f7e155]:
+              - time [ref=f7e156]: 23 May 2026
+            - heading [level=3] [ref=f7e158]:
+              - link "브라우저 렌더링 파이프" [ref=f7e159] [cursor=pointer]:
+                - /url: ./dev/browser-rendering-pipe
+        - listitem [ref=f7e160]:
+          - generic [ref=f7e161]:
+            - paragraph [ref=f7e162]:
+              - time [ref=f7e163]: 23 May 2026
+            - heading [level=3] [ref=f7e165]:
+              - link "CPU 작동원리" [ref=f7e166] [cursor=pointer]:
+                - /url: ./dev/cpu-how-does-a-cpu-work
+        - listitem [ref=f7e167]:
+          - generic [ref=f7e168]:
+            - paragraph [ref=f7e169]:
+              - time [ref=f7e170]: 23 May 2026
+            - heading [level=3] [ref=f7e172]:
+              - link "Computer Science" [ref=f7e173] [cursor=pointer]:
+                - /url: ./dev/cs-study-hongong
+      - paragraph [ref=f7e174]:
+        - link "dev (20)" [ref=f7e175] [cursor=pointer]:
+          - /url: ./dev/
+        - text: ·
+        - link "ai-ethics (2)" [ref=f7e176] [cursor=pointer]:
+          - /url: ./ai-ethics/
+        - text: ·
+        - link "startup (2)" [ref=f7e177] [cursor=pointer]:
+          - /url: ./startup/
+        - text: ·
+        - link "essay (6)" [ref=f7e178] [cursor=pointer]:
+          - /url: ./essay/
+  - generic [ref=f7e180]:
+    - heading "Graph View" [level=3] [ref=f7e181]
+    - button "Global Graph" [ref=f7e185] [cursor=pointer]
+  - contentinfo [ref=f7e188]:
+    - paragraph [ref=f7e189]:
+      - text: Created with
+      - link "Quartz v4.5.1" [ref=f7e190] [cursor=pointer]:
+        - /url: https://quartz.jzhao.xyz/
+      - text: © 2026
+    - list [ref=f7e191]:
+      - listitem [ref=f7e192]:
+        - link "GitHub" [ref=f7e193] [cursor=pointer]:
+          - /url: https://github.com/seulwithlove

@@ -1,0 +1,137 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - banner [ref=e6]:
+      - navigation "site" [ref=e7]:
+        - link "Oh-Research Blog" [ref=e8] [cursor=pointer]:
+          - /url: .
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "Claude" [ref=e11] [cursor=pointer]:
+              - /url: ./Claude/
+          - listitem [ref=e12]:
+            - link "LocalLLM" [ref=e13] [cursor=pointer]:
+              - /url: ./LocalLLM/
+          - listitem [ref=e14]:
+            - link "Mac" [ref=e15] [cursor=pointer]:
+              - /url: ./Mac/
+          - listitem [ref=e16]:
+            - link "Web" [ref=e17] [cursor=pointer]:
+              - /url: ./Web/
+          - listitem [ref=e18]:
+            - link "생활" [ref=e19] [cursor=pointer]:
+              - /url: ./생활/
+      - button "Search" [ref=e21] [cursor=pointer]:
+        - img "Search" [ref=e22]
+    - article [ref=e26]:
+      - paragraph [ref=e27]: macOS·터미널 환경, Claude Code, 로컬 LLM 같은 도구를 쓰면서 겪은 일을 기록합니다. 남에게 권하는 글보다는, 나중에 다시 읽고 그때의 상황과 선택을 떠올리기 위한 메모에 가깝습니다.
+    - separator [ref=e28]
+    - generic [ref=e30]:
+      - heading "최근 글" [level=2] [ref=e31]
+      - list [ref=e32]:
+        - listitem [ref=e33]:
+          - paragraph [ref=e34]:
+            - time [ref=e35]: 2026.11.09
+            - text: ·
+            - link "Claude" [ref=e36] [cursor=pointer]:
+              - /url: ./Claude/
+          - heading [level=3] [ref=e37]:
+            - link "Claude Code 상태 표시줄 띄우기" [ref=e38] [cursor=pointer]:
+              - /url: ./Claude/2026-11-09_claude-code-statusline
+          - paragraph [ref=e39]: Claude Code 터미널 아래쪽에 모델, 컨텍스트 사용률, 사용량 한도를 막대로 띄우는 상태 표시줄 설정과 스크립트 전문입니다.
+        - listitem [ref=e40]:
+          - paragraph [ref=e41]:
+            - time [ref=e42]: 2026.10.20
+            - text: ·
+            - link "Mac" [ref=e43] [cursor=pointer]:
+              - /url: ./Mac/
+          - heading [level=3] [ref=e44]:
+            - link "맥북에서 Dell U2720Q 모니터 밝기를 소프트웨어로 조절하기" [ref=e45] [cursor=pointer]:
+              - /url: ./Mac/2026-10-20_dell-u2720q-ddpm-brightness
+          - paragraph [ref=e46]: macOS에서 Dell U2720Q의 밝기를 조절하는 방법을 알게 되어 Dell 공식 앱 DDPM을 설치하고 밝기 조절이 되기까지의 과정과 DDPM으로 할 수 있는 기능들을 메뉴별로 정리한 기록.
+        - listitem [ref=e47]:
+          - paragraph [ref=e48]:
+            - time [ref=e49]: 2026.10.16
+            - text: ·
+            - link "Web" [ref=e50] [cursor=pointer]:
+              - /url: ./Web/
+          - heading [level=3] [ref=e51]:
+            - link "가비아 도메인으로 Google Sites와 GitHub Pages 연결하기" [ref=e52] [cursor=pointer]:
+              - /url: ./Web/2026-10-16_gabia-cloudflare-google-sites-github-pages
+          - paragraph [ref=e53]: ohsemin.com은 Google Sites 홈페이지로, blog.ohsemin.com은 Quartz 블로그로 연결하고 Cloudflare 무료 플랜으로 HTTPS 포워딩 문제를 해결한 기록.
+        - listitem [ref=e54]:
+          - paragraph [ref=e55]:
+            - time [ref=e56]: 2026.09.28
+            - text: ·
+            - link "Mac" [ref=e57] [cursor=pointer]:
+              - /url: ./Mac/
+          - heading [level=3] [ref=e58]:
+            - link "터미널에서 파일·폴더별 용량 확인하기" [ref=e59] [cursor=pointer]:
+              - /url: ./Mac/2026-09-28_terminal-disk-usage
+          - paragraph [ref=e60]: 터미널의 df는 디스크가 99%라는데 설정 앱은 266GB가 남았다고 해서, df·du·find로 무거운 폴더를 찾는 순서를 다시 정리하고 두 숫자가 갈리는 이유(purgeable 공간, 시스템·데이터 볼륨 분리, Dropbox 클라우드 파일)를 Apple·Dropbox 문서로 확인한 기록입니다.
+        - listitem [ref=e61]:
+          - paragraph [ref=e62]:
+            - time [ref=e63]: 2026.08.13
+            - text: ·
+            - link "Mac" [ref=e64] [cursor=pointer]:
+              - /url: ./Mac/
+          - heading [level=3] [ref=e65]:
+            - link "macOS 터미널에서 byobu 단축키가 안 먹는 이유와 해결법" [ref=e66] [cursor=pointer]:
+              - /url: ./Mac/2026-08-13_byobu-macos-keybindings
+          - paragraph [ref=e67]: 맥북에서 맥 스튜디오로 SSH로 붙어 쓰던 byobu에서 Ctrl-F2, Shift-F1이 전부 무반응이던 원인을 macOS 기본 터미널이 수정자+F키를 아예 전송하지 않는 데까지 따라간 뒤, 키 시퀀스 등록·방향키 전환·prefix 교체 세 갈래로 정리한 기록입니다.
+        - listitem [ref=e68]:
+          - paragraph [ref=e69]:
+            - time [ref=e70]: 2026.07.30
+            - text: ·
+            - link "Mac" [ref=e71] [cursor=pointer]:
+              - /url: ./Mac/
+          - heading [level=3] [ref=e72]:
+            - link "맥 터미널에서 한글이 섞여도 표가 안 깨지게 만들기" [ref=e73] [cursor=pointer]:
+              - /url: ./Mac/2026-07-30_monoplex-kr-nerd
+          - paragraph [ref=e74]: macOS 기본 터미널에서 박스 드로잉 선이 어긋나던 원인을 한글 글리프 부재와 East Asian Width까지 따라가 본 뒤 Monoplex KR Nerd 단일 폰트로 바꾼 기록입니다.
+        - listitem [ref=e75]:
+          - paragraph [ref=e76]:
+            - time [ref=e77]: 2026.07.27
+            - text: ·
+            - link "Mac" [ref=e78] [cursor=pointer]:
+              - /url: ./Mac/
+          - heading [level=3] [ref=e79]:
+            - link "rsync로 대용량 폴더 안전하게 옮기기" [ref=e80] [cursor=pointer]:
+              - /url: ./Mac/2026-07-27_rsync-large-transfer
+          - paragraph [ref=e81]: 164GB짜리 폴더를 원격 맥에서 로컬로 받으면서 scp 대신 rsync를 택한 이유와, 끝 슬래시·이어받기·세션 유지처럼 중간에 걸린 함정들을 순서대로 정리한 기록입니다.
+        - listitem [ref=e82]:
+          - paragraph [ref=e83]:
+            - time [ref=e84]: 2026.07.23
+            - text: ·
+            - link "Mac" [ref=e85] [cursor=pointer]:
+              - /url: ./Mac/
+          - heading [level=3] [ref=e86]:
+            - link "맥북에서 맥 스튜디오로 SSH 접속 환경 구축하기" [ref=e87] [cursor=pointer]:
+              - /url: ./Mac/2026-07-23_macos-ssh-setup
+          - paragraph [ref=e88]: 공유기를 바꾸면서 맥북에서 맥 스튜디오로 붙는 SSH 접속 설정을 키 생성부터 키체인 연동, known_hosts 정리, 공유기 재설정까지 다시 잡은 기록입니다.
+        - listitem [ref=e89]:
+          - paragraph [ref=e90]:
+            - time [ref=e91]: 2026.06.02
+            - text: ·
+            - link "LocalLLM" [ref=e92] [cursor=pointer]:
+              - /url: ./LocalLLM/
+          - heading [level=3] [ref=e93]:
+            - link "맥북에서 완전 로컬 LLM에 웹 검색 붙이기" [ref=e94] [cursor=pointer]:
+              - /url: ./LocalLLM/2026-06-02_local-llm-websearch
+          - paragraph [ref=e95]: M5 Pro MacBook(64GB)에서 LM Studio·SearXNG·AnythingLLM을 묶어 모델도 검색도 전부 기기 안에서 돌렸고, GGUF→MLX 교체와 모델 크기에 따른 검색 품질 차이까지 확인한 기록입니다.
+        - listitem [ref=e96]:
+          - paragraph [ref=e97]:
+            - time [ref=e98]: 2026.05.31
+            - text: ·
+            - link "Claude" [ref=e99] [cursor=pointer]:
+              - /url: ./Claude/
+          - heading [level=3] [ref=e100]:
+            - link "Claude Code의 Agent View 제대로 이해하기" [ref=e101] [cursor=pointer]:
+              - /url: ./Claude/2026-05-31_claude-code-agent-view
+          - paragraph [ref=e102]: claude agents로 여는 Agent View로 이미 열린 세션을 관리하려다 만난 어려움을 정리한 기록입니다.
+  - contentinfo [ref=e104]:
+    - text: © 2026 Oh-Research·
+    - link "GitHub" [ref=e105] [cursor=pointer]:
+      - /url: https://github.com/oh-research
+    - text: ·
+    - link "RSS" [ref=e106] [cursor=pointer]:
+      - /url: ./index.xml

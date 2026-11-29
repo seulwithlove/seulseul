@@ -1,0 +1,297 @@
+- generic [ref=f8e3]:
+  - generic [ref=f8e4]:
+    - heading [level=2] [ref=f8e5]:
+      - link "seulseul" [ref=f8e6] [cursor=pointer]:
+        - /url: ..
+    - generic [ref=f8e7]:
+      - button [ref=f8e10] [cursor=pointer]:
+        - paragraph [ref=f8e11]: Search
+        - img "Search" [ref=f8e12]
+      - button [ref=f8e17] [cursor=pointer]:
+        - img "Dark mode" [ref=f8e18]
+      - button [ref=f8e21] [cursor=pointer]:
+        - img "Reader mode" [ref=f8e22]
+    - generic [ref=f8e25]:
+      - button [expanded] [ref=f8e26] [cursor=pointer]:
+        - heading "Explorer" [level=2] [ref=f8e27]
+      - list [ref=f8e30]:
+        - listitem [ref=f8e31]:
+          - generic [ref=f8e32]:
+            - img [ref=f8e33] [cursor=pointer]
+            - link "dev" [ref=f8e35] [cursor=pointer]:
+              - /url: ../dev/
+          - list [ref=f8e37]:
+            - listitem [ref=f8e38]:
+              - link "Auth.js" [ref=f8e39] [cursor=pointer]:
+                - /url: ../dev/auth-js
+            - listitem [ref=f8e40]:
+              - link "Computer Science" [ref=f8e41] [cursor=pointer]:
+                - /url: ../dev/cs-study-hongong
+            - listitem [ref=f8e42]:
+              - link "CPU 작동원리" [ref=f8e43] [cursor=pointer]:
+                - /url: ../dev/cpu-how-does-a-cpu-work
+            - listitem [ref=f8e44]:
+              - link "CRUD 에서 중요한 포인트는 뭘까?" [ref=f8e45] [cursor=pointer]:
+                - /url: ../dev/crud
+            - listitem [ref=f8e46]:
+              - link "headers was called outside a request scope" [ref=f8e47] [cursor=pointer]:
+                - /url: ../dev/nextauth-server-action
+            - listitem [ref=f8e48]:
+              - link "Next.js" [ref=f8e49] [cursor=pointer]:
+                - /url: ../dev/nextjs
+            - listitem [ref=f8e50]:
+              - link "Next.js Learn" [ref=f8e51] [cursor=pointer]:
+                - /url: ../dev/nextjs-learn
+            - listitem [ref=f8e52]:
+              - link "Next.js Server Action" [ref=f8e53] [cursor=pointer]:
+                - /url: ../dev/nextjs-server-action
+            - listitem [ref=f8e54]:
+              - link "nextjs-runtime" [ref=f8e55] [cursor=pointer]:
+                - /url: ../dev/nextjs-runtime
+            - listitem [ref=f8e56]:
+              - link "React" [ref=f8e57] [cursor=pointer]:
+                - /url: ../dev/react
+            - listitem [ref=f8e58]:
+              - link "React Foundations" [ref=f8e59] [cursor=pointer]:
+                - /url: ../dev/react-foundation-course
+            - listitem [ref=f8e60]:
+              - link "React hooks" [ref=f8e61] [cursor=pointer]:
+                - /url: ../dev/react-hooks
+            - listitem [ref=f8e62]:
+              - link "React lifecycle" [ref=f8e63] [cursor=pointer]:
+                - /url: ../dev/react-lifecycle
+            - listitem [ref=f8e64]:
+              - 'link "Type error : delete vs deleteMany" [ref=f8e65] [cursor=pointer]':
+                - /url: ../dev/prisma-type-error
+            - listitem [ref=f8e66]:
+              - link "TypeScript" [ref=f8e67] [cursor=pointer]:
+                - /url: ../dev/typescript
+            - listitem [ref=f8e68]:
+              - link "Vercel로 프로젝트 배포 중 생긴 에러상황들" [ref=f8e69] [cursor=pointer]:
+                - /url: ../dev/vercel-deploy-nextjs
+            - listitem [ref=f8e70]:
+              - link "데이터 data" [ref=f8e71] [cursor=pointer]:
+                - /url: ../dev/data
+            - listitem [ref=f8e72]:
+              - link "명령어 Instruction" [ref=f8e73] [cursor=pointer]:
+                - /url: ../dev/instruction
+            - listitem [ref=f8e74]:
+              - link "브라우저 렌더링 파이프" [ref=f8e75] [cursor=pointer]:
+                - /url: ../dev/browser-rendering-pipe
+            - listitem [ref=f8e76]:
+              - link "컴퓨터 구조" [ref=f8e77] [cursor=pointer]:
+                - /url: ../dev/computer-architecture
+        - listitem [ref=f8e78]:
+          - generic [ref=f8e79]:
+            - img [ref=f8e80] [cursor=pointer]
+            - link "ai-ethics" [ref=f8e82] [cursor=pointer]:
+              - /url: ../ai-ethics/
+          - generic:
+            - list:
+              - listitem [ref=f8e83]:
+                - 'link "AI Ethics Study Note #1 - 외로움과 챗봇" [ref=f8e84] [cursor=pointer]':
+                  - /url: ../ai-ethics/ai-is-about-to-solve-loneliness
+              - listitem [ref=f8e85]:
+                - link "시민사회 생성형 AI 가이드 워크숍" [ref=f8e86] [cursor=pointer]:
+                  - /url: ../ai-ethics/workshop-genai-for-civic
+        - listitem [ref=f8e87]:
+          - generic [ref=f8e88]:
+            - img [ref=f8e89] [cursor=pointer]
+            - link "startup" [ref=f8e91] [cursor=pointer]:
+              - /url: ../startup/
+          - list [ref=f8e93]:
+            - listitem [ref=f8e94]:
+              - link "멘탈케어 스타트업 이야기" [ref=f8e95] [cursor=pointer]:
+                - /url: ../startup/orwellhealth-casestudy
+            - listitem [ref=f8e96]:
+              - link "바이브코딩 - 조승래 대표" [ref=f8e97] [cursor=pointer]:
+                - /url: ../startup/vibecoding-indielabs-seminar
+        - listitem [ref=f8e98]:
+          - generic [ref=f8e99]:
+            - img [ref=f8e100] [cursor=pointer]
+            - link "essay" [ref=f8e102] [cursor=pointer]:
+              - /url: ../essay/
+          - list [ref=f8e104]:
+            - listitem [ref=f8e105]:
+              - link "meet me - <2025 OFF THE RECORD> 전시 회고" [ref=f8e106] [cursor=pointer]:
+                - /url: ../essay/meetme-offtherecord-2025
+            - listitem [ref=f8e107]:
+              - link "개발 영어 표현 공부" [ref=f8e108] [cursor=pointer]:
+                - /url: ../essay/dev-english
+            - listitem [ref=f8e109]:
+              - link "공부가 되는 글쓰기 쓰기는 배움의 도구다" [ref=f8e110] [cursor=pointer]:
+                - /url: ../essay/writing-to-learn
+            - listitem [ref=f8e111]:
+              - link "그냥 안아볼 것" [ref=f8e112] [cursor=pointer]:
+                - /url: ../essay/30mins-writing-01
+            - listitem [ref=f8e113]:
+              - link "롱블랙" [ref=f8e114] [cursor=pointer]:
+                - /url: ../essay/longblack
+            - listitem [ref=f8e115]:
+              - link "인스피아 - 진짜로 필터버블이 문제인가?" [ref=f8e116] [cursor=pointer]:
+                - /url: ../essay/inspia-filterbuble
+        - listitem [ref=f8e117]:
+          - generic [ref=f8e118]:
+            - img [ref=f8e119] [cursor=pointer]
+            - link "projects" [ref=f8e121] [cursor=pointer]:
+              - /url: ../projects/
+          - generic:
+            - list:
+              - listitem [ref=f8e122]:
+                - link "kniitter" [ref=f8e123] [cursor=pointer]:
+                  - /url: ../projects/kniitter
+              - listitem [ref=f8e124]:
+                - link "Shadowpins [K-다크맵 투어]" [ref=f8e125] [cursor=pointer]:
+                  - /url: ../projects/k-darkmap-tour
+              - listitem [ref=f8e126]:
+                - link "Social Bookmark Application" [ref=f8e127] [cursor=pointer]:
+                  - /url: ../projects/social-bookmark
+              - listitem [ref=f8e128]:
+                - link "포근한 집 Cozy House" [ref=f8e129] [cursor=pointer]:
+                  - /url: ../projects/cozy-house
+        - listitem [ref=f8e130]
+  - generic [ref=f8e131]:
+    - generic [ref=f8e133]:
+      - navigation "breadcrumbs" [ref=f8e134]:
+        - generic [ref=f8e135]:
+          - link "Home" [ref=f8e136] [cursor=pointer]:
+            - /url: ../
+          - paragraph [ref=f8e137]: ❯
+        - generic [ref=f8e138]:
+          - link "essay" [ref=f8e139] [cursor=pointer]:
+            - /url: ../essay/
+          - paragraph [ref=f8e140]: ❯
+        - link "롱블랙" [ref=f8e142] [cursor=pointer]:
+          - /url: ""
+      - heading "롱블랙" [level=1] [ref=f8e143]
+      - paragraph [ref=f8e144]:
+        - generic [ref=f8e145]:
+          - text: "updated:"
+          - time [ref=f8e146]: 23 May 2026
+          - text: ","
+        - text: 9 min read
+      - list [ref=f8e147]:
+        - listitem [ref=f8e148]:
+          - link "글쓰기·독서" [ref=f8e149] [cursor=pointer]:
+            - /url: ../essay/?k=writing
+        - listitem [ref=f8e150]:
+          - link "생각" [ref=f8e151] [cursor=pointer]:
+            - /url: ../essay/?k=thinking
+    - article [ref=f8e152]:
+      - heading "롱블랙" [level=1] [ref=f8e153]:
+        - text: 롱블랙
+        - link [aria-hidden] [ref=f8e154] [cursor=pointer]:
+          - /url: "#롱블랙"
+      - list [ref=f8e158]:
+        - listitem [ref=f8e159]: 매일 한 편의 글을 읽으며 문장을 고르고 생각 꺼내기
+      - separator [ref=f8e160]
+      - 'heading "김태영 : 타짜와 추격자의 명장면 만든, 국내 1호 로케이션 매니저의 포착력" [level=2] [ref=f8e161]':
+        - text: "김태영 : 타짜와 추격자의 명장면 만든, 국내 1호 로케이션 매니저의 포착력"
+        - link [aria-hidden] [ref=f8e162] [cursor=pointer]:
+          - /url: "#김태영--타짜와-추격자의-명장면-만든-국내-1호-로케이션-매니저의-포착력"
+      - paragraph [ref=f8e166]:
+        - code [ref=f8e167]: 2025-12-22, 롱블랙 프렌즈 K
+      - blockquote [ref=f8e168]:
+        - list [ref=f8e169]:
+          - listitem [ref=f8e170]: 왜 내 일만 유독 힘들까, 나한테만 이런 사건이 터질까 한탄하면 일도, 인생도 진행될 수 없어요. 없다가도 일어나는게 변수예요.
+          - listitem [ref=f8e171]: 그런데 사람들은 ‘그럼에도 해낸 사람’을 더 오래 기억해줘요.
+          - listitem [ref=f8e172]: 15년간 로케이션을 다니며 모은 130만 장의 공간 데이터를 활용해, 2015년 촬영 장소를 대관하는 플랫폼 ‘로케이션 마켓’
+          - listitem [ref=f8e173]: 가까운 미래엔 이야기가 깃든 공간이 지식재산권(IP)로 인정받을 것
+          - listitem [ref=f8e174]: 남들이 가지 않은 길에만 ‘나만의 성취’가 기다리고 있으니까요
+          - listitem [ref=f8e175]: 사진은 뺄셈의 예술이에요. 세상의 모든 풍경 중, 내가 보여주고 싶은 것만 남기고 나머지는 프레임 밖으로 덜어내니까요
+          - listitem [ref=f8e176]: 자신의 ‘가능성’을 주변에 뿌렸어요
+          - listitem [ref=f8e177]: 의뢰인의 요구를 잘 듣는 게 정답이 아니다
+          - listitem [ref=f8e178]: 영상 업계에 소문이 돌기 시작합니다. “로케이션 매니저라는 사람이 있는데, 장소 찾는 귀찮은 일을 기대 이상으로 해낸다”고요
+          - listitem [ref=f8e179]: 더 중요한 건 그 공간이 품은 ‘이야기’를 읽어내는 해석력
+          - listitem [ref=f8e180]: 카페를 빌리고 싶으면, 커피 한 잔을 마시며 사장님의 표정과 몸짓을 살피다, 조용히 다가가 이야기하죠. 이곳이 얼마나 아름다운지를요. … 어느새 말동무가 되어있으면, 그때 명함을 드린 뒤 빠르게 일을 시작하죠
+          - listitem [ref=f8e181]: 자신의 업을 재정의할 때
+      - list [ref=f8e182]:
+        - listitem [ref=f8e183]: 정의내리고, 내 길을 만들기
+        - listitem [ref=f8e184]: 진심을 다했을때의 결과는 나 자신을 위한 거기도 하다는걸 기억하자
+      - 'heading "롱블랙 2026 : ‘왜 일하는가’ 묻는 시대, 18인이 말하는 의미와 이유" [level=2] [ref=f8e185]':
+        - text: "롱블랙 2026 : ‘왜 일하는가’ 묻는 시대, 18인이 말하는 의미와 이유"
+        - link [aria-hidden] [ref=f8e186] [cursor=pointer]:
+          - /url: "#롱블랙-2026--왜-일하는가-묻는-시대-18인이-말하는-의미와-이유"
+      - paragraph [ref=f8e190]:
+        - code [ref=f8e191]: 2025-12-05, 롱블랙 프렌즈 L
+      - blockquote [ref=f8e192]:
+        - list [ref=f8e193]:
+          - listitem [ref=f8e194]: 내 삶의 중심을 내 안으로 들어오게 하기 위해 뭐라도 하시기 바랍니다
+          - listitem [ref=f8e195]: 옳고 그름의 함정에 빠지지 않아야 합니다. 내 취향이 옳은지 그른지는 누구도 알 수 없어요. 하지만 내가 괜찮다, 나쁘지 않다, 결정했다면 이걸 옳게 만들어야 합니다. 리더십이란 자기 확신을 설득력 있게 전개할 수 있는가의 문제예요
+          - listitem [ref=f8e196]: 숫자 너머의 이면을 주목해야 한다
+          - listitem [ref=f8e197]: 항상 ‘어떻게 느끼나?’ 직관적인 느낌을 먼저 생각하세요. ‘뭔가 좋다’, ‘뭔가 나쁘다’. 이렇게 직관적으로 사물을 포착할 수 있는 감각이 요구될 겁니다. 이건 AI가 갖지 못한, 사람만이 가진 ‘센스’죠
+      - list [ref=f8e198]:
+        - listitem [ref=f8e199]: 어제를 떠들석하게 만든 기술이 오늘은 시들해지는 날들이다. 무얼 공부해야하고, 무얼 해야 앞으로의 인생을 계속해서 살아갈수 있을까 고민이 되는 날들. 불안과 두려움이 어느때보다도 더 크게 와서 어떤 날엔 다 해볼 수 있다 싶다가도 어떤 날엔 그냥 끝나버리면 좋겠다 싶다.
+      - separator [ref=f8e200]
+      - 'heading "이지풍 : 한화이글스 트레이닝 코치의 반등 전략 “죽기 살기로 하지 마라”" [level=2] [ref=f8e201]':
+        - text: "이지풍 : 한화이글스 트레이닝 코치의 반등 전략 “죽기 살기로 하지 마라”"
+        - link [aria-hidden] [ref=f8e202] [cursor=pointer]:
+          - /url: "#이지풍--한화이글스-트레이닝-코치의-반등-전략-죽기-살기로-하지-마라"
+      - paragraph [ref=f8e206]:
+        - code [ref=f8e207]: 2025-12-02, 롱블랙 프렌즈 C
+      - blockquote [ref=f8e208]:
+        - list [ref=f8e209]:
+          - listitem [ref=f8e210]: 시간은 짧아도 연습량이 적지 않았어요
+          - listitem [ref=f8e211]: 쉬어야 할 때 쉬는 것. 그게 선수 몸을 오래, 멀리 가게 한다는 걸 확신했습니다
+          - listitem [ref=f8e212]: 중요한 건 ‘권한이 생겼을 때 바꾸는가’예요. 막상 올라가면 나도 가만히 있는 게 더 편하거든요
+          - listitem [ref=f8e213]: 똑바로 들여다봐야죠. 내가 불안해서 한 행동이 내 목표를 이루는 데 도움이 됐는지
+          - listitem [ref=f8e214]: 함부로 먼저 다가가 조언하지 않는다
+          - listitem [ref=f8e215]: 입사할 때는 ‘그 일을 잘할 수 있으니’ 뽑힌 거예요. 근데 시간이 지나 ‘나는 일을 못 하나?‘라는 생각이 들면, 그건 능력이 아닌 다른 이유일 때가 많아요. 그걸 모르고 자책하며 일에만 매달리면 나아질 수가 없죠. 그러다 번아웃이 오는 거예요
+          - listitem [ref=f8e216]: 조언이 통할 수 있는 조건을 하나 소개했어요. ‘득고 이해하는데 그치지 않고, 행동으로 옮기는 것’
+          - listitem [ref=f8e217]: 조언을 늘 행동으로 옮기는 선수들이 성장
+          - listitem [ref=f8e218]: 문제 해결법을 실행에 옮겨 해결하는 경험이 쌓이면 그건 곧 자신감이 됩니다. 멘탈을 후천적으로 강하게 만드는 법
+      - separator [ref=f8e219]
+      - 'heading "정서적 연봉 : ‘직장 내 외로움’은 왜 월급으로 해결되지 않을까" [level=2] [ref=f8e220]':
+        - text: "정서적 연봉 : ‘직장 내 외로움’은 왜 월급으로 해결되지 않을까"
+        - link [aria-hidden] [ref=f8e221] [cursor=pointer]:
+          - /url: "#정서적-연봉--직장-내-외로움은-왜-월급으로-해결되지-않을까"
+      - paragraph [ref=f8e225]:
+        - code [ref=f8e226]: 2025-12-09, 신재용 회계학자, 롱블랙 프렌즈 L
+      - blockquote [ref=f8e227]:
+        - list [ref=f8e228]:
+          - listitem [ref=f8e229]: 지금의 이십 대들은 원칙과 예측 가능성을 중요하게 여긴다
+          - listitem [ref=f8e230]: 직장 내 외로움은 물론, 회사를 떠나고 싶은 마음은 ‘다닐수록 나를 파괴한다’는 느낌이 들때
+          - listitem [ref=f8e231]: 반면 내가 이 회사의 행보나 결정, 제도가 ‘납득’이 되면 계속 이곳을 다닐 수 있어요
+          - listitem [ref=f8e232]: 중요하게 볼 키워드는 ‘납득’이에요. 직장인뿐 아니라 대학생도 납득해야 움직이는 시대
+          - listitem [ref=f8e233]: 정서적 연봉은 회사와 구성원의 노력에 따라 변하는 가치
+          - listitem [ref=f8e234]: 사람은 비용입니까? 투자입니까?
+          - listitem [ref=f8e235]: 일터에서 느낀 가치를 100% 정량화할 수는 없을 겁니다. 하지만 그렇다고 시도조차 하지 않는 것보다는 도전했을 때 얻는 장점이 더 많다
+      - list [ref=f8e236]:
+        - listitem [ref=f8e237]: 면접을 보면 솔직해지지 못한다. 일하는 나는 능력있고, 강하고, 이성적이고, 현실적인데, 작아진 자존감이 그순간엔 아예 사라져 버리는건지 모든 것에 오케이가 된다.
+        - listitem [ref=f8e238]: 희망연봉 질문에 나를 깎아서 없어버리는 내 자신이 부끄러웠는데 이참에 좀 정신차리자. 내가 나를 지키지 누가 나를 지키나.
+        - listitem [ref=f8e239]: 일하는 거에 있어서는 어디가서 뒤쳐지지 않는다는걸, 그럼 그만큼의 연봉을 요구할수 있다는걸! 내가 내 자리를 만든다!
+    - separator [ref=f8e240]
+  - generic [ref=f8e241]:
+    - generic [ref=f8e242]:
+      - heading "Graph View" [level=3] [ref=f8e243]
+      - button "Global Graph" [ref=f8e245] [cursor=pointer]
+    - generic [ref=f8e248]:
+      - button [expanded] [ref=f8e249] [cursor=pointer]:
+        - heading "Table of Contents" [level=3] [ref=f8e250]
+      - list [ref=f8e253]:
+        - listitem [ref=f8e254]:
+          - link "롱블랙" [ref=f8e255] [cursor=pointer]:
+            - /url: "#롱블랙"
+        - listitem [ref=f8e256]:
+          - 'link "김태영 : 타짜와 추격자의 명장면 만든, 국내 1호 로케이션 매니저의 포착력" [ref=f8e257] [cursor=pointer]':
+            - /url: "#김태영--타짜와-추격자의-명장면-만든-국내-1호-로케이션-매니저의-포착력"
+        - listitem [ref=f8e258]:
+          - 'link "롱블랙 2026 : ‘왜 일하는가’ 묻는 시대, 18인이 말하는 의미와 이유" [ref=f8e259] [cursor=pointer]':
+            - /url: "#롱블랙-2026--왜-일하는가-묻는-시대-18인이-말하는-의미와-이유"
+        - listitem [ref=f8e260]:
+          - 'link "이지풍 : 한화이글스 트레이닝 코치의 반등 전략 “죽기 살기로 하지 마라”" [ref=f8e261] [cursor=pointer]':
+            - /url: "#이지풍--한화이글스-트레이닝-코치의-반등-전략-죽기-살기로-하지-마라"
+        - listitem [ref=f8e262]:
+          - 'link "정서적 연봉 : ‘직장 내 외로움’은 왜 월급으로 해결되지 않을까" [ref=f8e263] [cursor=pointer]':
+            - /url: "#정서적-연봉--직장-내-외로움은-왜-월급으로-해결되지-않을까"
+        - listitem [ref=f8e264]
+  - contentinfo [ref=f8e265]:
+    - paragraph [ref=f8e266]:
+      - text: Created with
+      - link "Quartz v4.5.1" [ref=f8e267] [cursor=pointer]:
+        - /url: https://quartz.jzhao.xyz/
+      - text: © 2026
+    - list [ref=f8e268]:
+      - listitem [ref=f8e269]:
+        - link "GitHub" [ref=f8e270] [cursor=pointer]:
+          - /url: https://github.com/seulwithlove

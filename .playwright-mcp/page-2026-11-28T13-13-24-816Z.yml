@@ -1,0 +1,136 @@
+- generic [ref=f4e3]:
+  - generic [ref=f4e4]:
+    - heading [level=2] [ref=f4e5]:
+      - link "seulseul" [ref=f4e6] [cursor=pointer]:
+        - /url: .
+    - generic [ref=f4e7]:
+      - button [ref=f4e10] [cursor=pointer]:
+        - paragraph [ref=f4e11]: Search
+        - img "Search" [ref=f4e12]
+      - button [ref=f4e17] [cursor=pointer]:
+        - img "Dark mode" [ref=f4e18]
+      - button [ref=f4e21] [cursor=pointer]:
+        - img "Reader mode" [ref=f4e22]
+    - generic [ref=f4e25]:
+      - button [expanded] [ref=f4e26] [cursor=pointer]:
+        - heading "Explorer" [level=2] [ref=f4e27]
+      - list [ref=f4e30]:
+        - listitem [ref=f4e31]
+  - generic [ref=f4e32]:
+    - generic [ref=f4e34]:
+      - heading "Welcome to Seulseul" [level=1] [ref=f4e35]
+      - paragraph [ref=f4e36]:
+        - generic [ref=f4e37]:
+          - text: "updated:"
+          - time [ref=f4e38]: 27 Oct 2026
+          - text: ","
+        - text: 1 min read
+    - article [ref=f4e39]:
+      - paragraph [ref=f4e40]: Hello.o Let’s do seulseul!
+    - separator [ref=f4e41]
+    - generic [ref=f4e42]:
+      - generic [ref=f4e43]:
+        - heading "Projects" [level=2] [ref=f4e44]
+        - list [ref=f4e45]:
+          - listitem [ref=f4e46]:
+            - link "Shadowpins [K-다크맵 투어] Shadowpins [K-다크맵 투어] 한국에서 발생하는 길거리 괴롭힘 사건을 수집·분류하여 웹 지도로 시각화한 서비스 K-다크맵 투어 link 서비스소개 🔗 github 개요 학교 앞 바바리맨, 헌팅포차 앞 과도한 호객행위, 어두운 골목의 미행 등 일상에서 반복적으로 발생하지만 가시화되지 않는 크고 작은 위협을 데이터로 정량화 2014년~2025년 뉴스 기사 기반 길거리 괴롭힘 사건 수집 괴롭힘 유형 및 발생 지역 분류, 정제 수집 데이터 인터랙티브 웹 지도 시각화 웹 서비스 제작 &amp; 배포 기술 스택 분류기술프레임워크Vu... webpage feminism vue" [ref=f4e47] [cursor=pointer]:
+              - /url: ./projects/k-darkmap-tour
+              - generic [ref=f4e48]: Shadowpins [K-다크맵 투어]
+              - generic [ref=f4e49]: Shadowpins [K-다크맵 투어] 한국에서 발생하는 길거리 괴롭힘 사건을 수집·분류하여 웹 지도로 시각화한 서비스 K-다크맵 투어 link 서비스소개 🔗 github 개요 학교 앞 바바리맨, 헌팅포차 앞 과도한 호객행위, 어두운 골목의 미행 등 일상에서 반복적으로 발생하지만 가시화되지 않는 크고 작은 위협을 데이터로 정량화 2014년~2025년 뉴스 기사 기반 길거리 괴롭힘 사건 수집 괴롭힘 유형 및 발생 지역 분류, 정제 수집 데이터 인터랙티브 웹 지도 시각화 웹 서비스 제작 &amp; 배포 기술 스택 분류기술프레임워크Vu...
+              - generic [ref=f4e50]:
+                - generic [ref=f4e51]: webpage
+                - generic [ref=f4e52]: feminism
+                - generic [ref=f4e53]: vue
+          - listitem [ref=f4e54]:
+            - link "Social Bookmark Application Social Bookmark Application Next.js(App Router), Prisma 기반 풀스택 개발 학습 청년취업사관학교 SeSAC 클론코딩 프로젝트 2025. 8 ~ 2025. nextjs react" [ref=f4e55] [cursor=pointer]:
+              - /url: ./projects/social-bookmark
+              - generic [ref=f4e56]: Social Bookmark Application
+              - generic [ref=f4e57]: Social Bookmark Application Next.js(App Router), Prisma 기반 풀스택 개발 학습 청년취업사관학교 SeSAC 클론코딩 프로젝트 2025. 8 ~ 2025.
+              - generic [ref=f4e58]:
+                - generic [ref=f4e59]: nextjs
+                - generic [ref=f4e60]: react
+          - listitem [ref=f4e61]:
+            - link "포근한 집 Cozy House 포근한 집 Cozy House Computer Vision 활용 Flutter 어플리케이션 모두의연구소 아이펠 캠퍼스 코어과정 팀프로젝트 이슬, 이선재, 김양희, 조수민 2 ~ 2024. ai python fastapi websocket flutter" [ref=f4e62] [cursor=pointer]:
+              - /url: ./projects/cozy-house
+              - generic [ref=f4e63]: 포근한 집 Cozy House
+              - generic [ref=f4e64]: 포근한 집 Cozy House Computer Vision 활용 Flutter 어플리케이션 모두의연구소 아이펠 캠퍼스 코어과정 팀프로젝트 이슬, 이선재, 김양희, 조수민 2 ~ 2024.
+              - generic [ref=f4e65]:
+                - generic [ref=f4e66]: ai
+                - generic [ref=f4e67]: python
+                - generic [ref=f4e68]: fastapi
+                - generic [ref=f4e69]: websocket
+                - generic [ref=f4e70]: flutter
+          - listitem [ref=f4e71]:
+            - link "kniitter kniitter Next.js(App Router) + React Native 기반 풀스택 프로젝트 청년취업사관학교 SeSAC 프로젝트 수업내용 기반 바이브코딩(Cursor) 12 ~ 11. nextjs react-native" [ref=f4e72] [cursor=pointer]:
+              - /url: ./projects/kniitter
+              - generic [ref=f4e73]: kniitter
+              - generic [ref=f4e74]: kniitter Next.js(App Router) + React Native 기반 풀스택 프로젝트 청년취업사관학교 SeSAC 프로젝트 수업내용 기반 바이브코딩(Cursor) 12 ~ 11.
+              - generic [ref=f4e75]:
+                - generic [ref=f4e76]: nextjs
+                - generic [ref=f4e77]: react-native
+        - paragraph [ref=f4e78]:
+          - link "모든 프로젝트 →" [ref=f4e79] [cursor=pointer]:
+            - /url: ./projects/
+      - generic [ref=f4e80]:
+        - heading "Recent posts" [level=2] [ref=f4e81]
+        - list [ref=f4e82]:
+          - listitem [ref=f4e83]:
+            - generic [ref=f4e84]:
+              - paragraph [ref=f4e85]:
+                - time [ref=f4e86]: 07 Sept 2026
+              - heading [level=3] [ref=f4e88]:
+                - link "그냥 안아볼 것" [ref=f4e89] [cursor=pointer]:
+                  - /url: ./essay/30mins-writing-01
+          - listitem [ref=f4e90]:
+            - generic [ref=f4e91]:
+              - paragraph [ref=f4e92]:
+                - time [ref=f4e93]: 23 May 2026
+              - heading [level=3] [ref=f4e95]:
+                - link "Auth.js" [ref=f4e96] [cursor=pointer]:
+                  - /url: ./dev/auth-js
+          - listitem [ref=f4e97]:
+            - generic [ref=f4e98]:
+              - paragraph [ref=f4e99]:
+                - time [ref=f4e100]: 23 May 2026
+              - heading [level=3] [ref=f4e102]:
+                - link "브라우저 렌더링 파이프" [ref=f4e103] [cursor=pointer]:
+                  - /url: ./dev/browser-rendering-pipe
+          - listitem [ref=f4e104]:
+            - generic [ref=f4e105]:
+              - paragraph [ref=f4e106]:
+                - time [ref=f4e107]: 23 May 2026
+              - heading [level=3] [ref=f4e109]:
+                - link "CPU 작동원리" [ref=f4e110] [cursor=pointer]:
+                  - /url: ./dev/cpu-how-does-a-cpu-work
+          - listitem [ref=f4e111]:
+            - generic [ref=f4e112]:
+              - paragraph [ref=f4e113]:
+                - time [ref=f4e114]: 23 May 2026
+              - heading [level=3] [ref=f4e116]:
+                - link "Computer Science" [ref=f4e117] [cursor=pointer]:
+                  - /url: ./dev/cs-study-hongong
+        - paragraph [ref=f4e118]:
+          - link "dev (20)" [ref=f4e119] [cursor=pointer]:
+            - /url: ./dev/
+          - text: ·
+          - link "ai-ethics (2)" [ref=f4e120] [cursor=pointer]:
+            - /url: ./ai-ethics/
+          - text: ·
+          - link "startup (2)" [ref=f4e121] [cursor=pointer]:
+            - /url: ./startup/
+          - text: ·
+          - link "essay (6)" [ref=f4e122] [cursor=pointer]:
+            - /url: ./essay/
+  - generic [ref=f4e124]:
+    - heading "Graph View" [level=3] [ref=f4e125]
+    - button "Global Graph" [ref=f4e129] [cursor=pointer]
+  - contentinfo [ref=f4e132]:
+    - paragraph [ref=f4e133]:
+      - text: Created with
+      - link "Quartz v4.5.1" [ref=f4e134] [cursor=pointer]:
+        - /url: https://quartz.jzhao.xyz/
+      - text: © 2026
+    - list [ref=f4e135]:
+      - listitem [ref=f4e136]:
+        - link "GitHub" [ref=f4e137] [cursor=pointer]:
+          - /url: https://github.com/seulwithlove
