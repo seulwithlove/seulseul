@@ -1,8 +1,6 @@
 ---
 title: Welcome to Seulseul
-created: 2025-10-11, 17:14
-updated: 2025-10-11T17:14
-modified: 2026-09-07, 20:03
+memo: "소개 문구/프로필을 포트폴리오 톤으로 다듬기 (현재는 기존 문구 유지)"
 ---
 
 Hello.o<br>

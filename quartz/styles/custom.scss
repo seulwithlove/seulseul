@@ -1,3 +1,111 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
-// put your custom CSS here!
+// 배치: mwalton.me 처럼 가운데 1 column (header → 본문 → graph·backlinks → footer)
+// 글꼴·크기: blog.ohsemin.com 참고
+$column: 750px;
+
+body {
+  font-size: 17px;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.page {
+  max-width: calc(#{$column} + 2rem);
+
+  & > #quartz-body {
+    display: flex;
+    flex-direction: column;
+    padding: 0 1rem;
+
+    & .sidebar.left,
+    & .sidebar.right {
+      position: static;
+      height: auto;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    & .sidebar.left {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      padding-top: 2rem;
+
+      & > .page-title {
+        margin: 0 auto 0 0;
+      }
+      & > .search {
+        width: 12rem;
+        max-width: 100%;
+      }
+    }
+
+    & .page-header {
+      margin: 2rem 0 0;
+    }
+
+    & .sidebar.right {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 2rem;
+
+      & > * {
+        flex: 1 1 18rem;
+        max-height: 24rem;
+      }
+      &:empty {
+        display: none;
+      }
+    }
+
+    // 본문 끝 구분선은 footer 앞 한 곳에만
+    & .center > hr {
+      display: none;
+    }
+    & footer {
+      margin-top: 3rem;
+      border-top: 1px solid var(--lightgray);
+    }
+  }
+}
+
+article {
+  h1,
+  h2,
+  h3 {
+    line-height: 1.45;
+  }
+}
+
+li.section-li .desc {
+  & > h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+  & > p.summary {
+    margin: 0.2rem 0 0;
+    font-size: 0.9rem;
+    color: var(--gray);
+  }
+}
+
+// 날짜 등 meta 는 작고 흐리게, 목록 제목은 진한 색
+.content-meta,
+li.section-li .meta {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+li.section-li .desc > h3 > a.internal {
+  color: var(--dark);
+
+  &:hover {
+    color: var(--secondary);
+  }
+}
