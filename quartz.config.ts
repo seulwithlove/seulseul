@@ -82,7 +82,7 @@ const config: QuartzConfig = {
 			Plugin.AliasRedirects(),
 			Plugin.ComponentResources(),
 			Plugin.ContentPage(),
-			// 분야 폴더 → 키워드 필터, projects/ → 프로젝트 카드 (components/pages/SiteFolderContent.tsx)
+			// 분야 폴더 → 키워드 필터, projects/ → 프로젝트 제목 목록 (components/pages/SiteFolderContent.tsx)
 			Plugin.FolderPage({ pageBody: Component.SiteFolderContent() }),
 			Plugin.TagPage(),
 			Plugin.ContentIndex({

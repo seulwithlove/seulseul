@@ -24,11 +24,10 @@ import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import SiteFolderContent from "./pages/SiteFolderContent"
-import PostKeywords from "./PostKeywords"
+import SiteNav from "./SiteNav"
 import PostSummary from "./PostSummary"
 import ProjectMeta from "./ProjectMeta"
 import RelatedPosts from "./RelatedPosts"
-import HomeSections from "./HomeSections"
 
 export {
   ArticleTitle,
@@ -57,9 +56,8 @@ export {
   Flex,
   ConditionalRender,
   SiteFolderContent,
-  PostKeywords,
+  SiteNav,
   PostSummary,
   ProjectMeta,
   RelatedPosts,
-  HomeSections,
 }

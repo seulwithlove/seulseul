@@ -3,6 +3,7 @@ import readingTime from "reading-time";
 import { i18n } from "../i18n";
 import { classNames } from "../util/lang";
 import { Date as DateComponent } from "./Date";
+import { isPost, topicOf } from "./portfolio";
 import style from "./styles/contentMeta.scss";
 import type { QuartzComponentConstructor, QuartzComponentProps } from "./types";
 
@@ -53,6 +54,11 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
 						</span>,
 					);
 				}
+			}
+
+			// 글은 날짜 뒤에 분야 표시
+			if (isPost(fileData)) {
+				segments.push(<span>{topicOf(fileData)}</span>);
 			}
 
 			// Display reading time if enabled

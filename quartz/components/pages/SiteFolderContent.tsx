@@ -7,8 +7,8 @@ import { topics } from "../../../keywords.config"
 
 /**
  * 폴더 페이지 분기:
- *  - <분야>/index   → 키워드 필터 + 글 목록 (분야: keywords.config.ts topics)
- *  - projects/index → 프로젝트 카드
+ *  - <분야>/index   → 글 목록 (분야: keywords.config.ts topics)
+ *  - projects/index → 프로젝트 제목 목록
  *  - 그 외          → Quartz 기본 폴더 목록
  */
 export default (() => {
@@ -24,6 +24,5 @@ export default (() => {
   }
 
   SiteFolderContent.css = concatenateResources(Posts.css, Projects.css, Default.css)
-  SiteFolderContent.afterDOMLoaded = Posts.afterDOMLoaded
   return SiteFolderContent
 }) satisfies QuartzComponentConstructor

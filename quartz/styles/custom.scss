@@ -1,8 +1,7 @@
 @use "./base.scss";
 @use "./variables.scss" as *;
 
-// 배치: mwalton.me 처럼 가운데 1 column (header → 본문 → graph·backlinks → footer)
-// 글꼴·크기: blog.ohsemin.com 참고
+// 홈 본문: mwalton.me (소개 → graph·backlinks) / 그 외 구성·글꼴: blog.ohsemin.com
 $column: 750px;
 
 body {
@@ -34,13 +33,14 @@ body {
       flex-wrap: wrap;
       align-items: center;
       gap: 1rem;
-      padding-top: 2rem;
+      padding: 2rem 0 0.9rem;
+      border-bottom: 1px solid var(--lightgray);
 
-      & > .page-title {
-        margin: 0 auto 0 0;
+      & > .site-nav {
+        margin-right: auto;
       }
       & > .search {
-        width: 12rem;
+        width: 10rem;
         max-width: 100%;
       }
     }
@@ -64,13 +64,11 @@ body {
       }
     }
 
-    // 본문 끝 구분선은 footer 앞 한 곳에만
     & .center > hr {
       display: none;
     }
     & footer {
       margin-top: 3rem;
-      border-top: 1px solid var(--lightgray);
     }
   }
 }
@@ -83,29 +81,111 @@ article {
   }
 }
 
-li.section-li .desc {
-  & > h3 {
-    margin: 0;
-    font-size: 1.1rem;
-  }
-  & > p.summary {
-    margin: 0.2rem 0 0;
-    font-size: 0.9rem;
-    color: var(--gray);
-  }
+li.section-li .desc > h3 {
+  margin: 0;
+  font-size: 1.1rem;
 }
 
-// 날짜 등 meta 는 작고 흐리게, 목록 제목은 진한 색
+// 날짜 등 meta 는 작고 흐리게
 .content-meta,
 li.section-li .meta {
   font-size: 0.85rem;
   color: var(--gray);
 }
 
+.content-meta > span:not(:last-child)::after {
+  content: "·";
+  margin: 0 0.4rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.75rem;
+
+  .site-title {
+    font-family: var(--titleFont);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    margin: 0;
+  }
+  li > a {
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+}
+
+// link 색: 평소에는 글자색, hover 와 현재 page 에만 포인트 색 (글 본문 안의 link 는 제외)
+.site-nav a,
+footer a,
+body[data-slug="index"] article a.internal,
+li.post-row h3 > a.internal,
 li.section-li .desc > h3 > a.internal {
   color: var(--dark);
 
   &:hover {
     color: var(--secondary);
+  }
+}
+
+footer a {
+  color: var(--gray);
+  font-weight: 400;
+}
+
+.site-nav li > a {
+  color: var(--darkgray);
+
+  &:hover,
+  &.active {
+    color: var(--secondary);
+  }
+}
+
+// 목차: 넓은 화면에서만, 본문 오른쪽 여백에 고정
+.page > #quartz-body .sidebar.right > .toc {
+  display: none;
+}
+
+@media all and #{$desktop} {
+  body:not([data-slug="index"]) .page > #quartz-body .sidebar.right > .toc {
+    display: flex;
+    position: fixed;
+    top: 8rem;
+    left: calc(50% + #{$column} / 2 + 1.5rem);
+    width: min(220px, calc(50vw - #{$column} / 2 - 2.5rem));
+    max-height: calc(100vh - 10rem);
+  }
+}
+
+// 홈 메인 이미지 (mwalton.me: 소개글 위 가운데 그림)
+body[data-slug="index"] article {
+  .home-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 3 / 2;
+    max-width: 520px;
+    margin: 2rem auto;
+    border: 1px dashed var(--gray);
+    border-radius: 8px;
+    color: var(--gray);
+  }
+  img {
+    display: block;
+    max-width: 520px;
+    width: 100%;
+    margin: 2rem auto;
   }
 }

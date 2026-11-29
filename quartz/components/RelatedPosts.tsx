@@ -1,7 +1,5 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
-import listStyle from "./styles/listPage.scss"
-import keywordStyle from "./styles/keywordFilter.scss"
-import { concatenateResources } from "../util/resources"
+import portfolioStyle from "./styles/portfolio.scss"
 import { PostRow, isProject, postsOf } from "./portfolio"
 
 /** 프로젝트 페이지 하단: frontmatter `project: <프로젝트 파일명>` 이 지정된 글을 자동 나열 */
@@ -11,9 +9,9 @@ const RelatedPosts: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompon
   const related = postsOf(allFiles, cfg).filter((p) => String(p.frontmatter?.project ?? "") === key)
   if (related.length === 0) return null
   return (
-    <div class="home-section">
+    <div class="related-posts">
       <h2>관련 글</h2>
-      <ul class="section-ul">
+      <ul class="post-list">
         {related.map((page) => (
           <PostRow page={page} from={fileData.slug!} cfg={cfg} />
         ))}
@@ -21,5 +19,5 @@ const RelatedPosts: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompon
     </div>
   )
 }
-RelatedPosts.css = concatenateResources(listStyle, keywordStyle)
+RelatedPosts.css = portfolioStyle
 export default (() => RelatedPosts) satisfies QuartzComponentConstructor

@@ -1,9 +1,9 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
-import keywordStyle from "../styles/keywordFilter.scss"
+import portfolioStyle from "../styles/portfolio.scss"
 import { Root } from "hast"
 import { ComponentChildren } from "preact"
 import { htmlToJsx } from "../../util/jsx"
-import { ProjectCards, projectsOf } from "../portfolio"
+import { ProjectList, projectsOf } from "../portfolio"
 
 export default (() => {
   const ProjectsContent: QuartzComponent = (props: QuartzComponentProps) => {
@@ -16,10 +16,10 @@ export default (() => {
     return (
       <div class="popover-hint">
         <article>{content}</article>
-        <ProjectCards projects={projectsOf(allFiles, cfg)} from={fileData.slug!} />
+        <ProjectList projects={projectsOf(allFiles, cfg)} from={fileData.slug!} />
       </div>
     )
   }
-  ProjectsContent.css = keywordStyle
+  ProjectsContent.css = portfolioStyle
   return ProjectsContent
 }) satisfies QuartzComponentConstructor

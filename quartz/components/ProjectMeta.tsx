@@ -1,5 +1,5 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
-import keywordStyle from "./styles/keywordFilter.scss"
+import portfolioStyle from "./styles/portfolio.scss"
 import { isProject, str, strList } from "./portfolio"
 
 /** 프로젝트 페이지 상단 요약: 기간 / 역할 / 스택 / 링크 (frontmatter: period, role, stack, github, demo) */
@@ -46,5 +46,5 @@ const ProjectMeta: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     </div>
   )
 }
-ProjectMeta.css = keywordStyle
+ProjectMeta.css = portfolioStyle
 export default (() => ProjectMeta) satisfies QuartzComponentConstructor

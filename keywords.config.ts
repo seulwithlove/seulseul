@@ -1,10 +1,4 @@
-/**
- * 분야 폴더(topics) 상단에 보여줄 "주요 키워드" 고정 목록.
- *
- * - 글의 frontmatter `tags: [react, nextjs]` 에는 아래 key 값만 사용하세요.
- * - 목록 순서가 필터 바에 표시되는 순서입니다.
- * - 목록에 없는 태그를 쓰면 빌드 로그에 경고가 나옵니다 (필터 바에는 노출되지 않음).
- */
+// keywords: 글 frontmatter `tags` 의 key 목록. tag filter UI 는 제거한 상태라 현재 build 에서 쓰지 않음.
 /**
  * 분야 폴더 (content/<key>/). 여기 등록된 폴더의 md 만 "글"로 취급합니다.
  * 목록 순서가 홈에 표시되는 순서입니다.
@@ -37,6 +31,3 @@ export const keywords: Keyword[] = [
   { key: "thinking", label: "생각" },
   { key: "study", label: "공부노트" },
 ]
-
-/** 여러 키워드를 선택했을 때: "and" = 모두 포함 / "or" = 하나라도 포함 */
-export const filterMode: "and" | "or" = "and"
