@@ -36,20 +36,23 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
 			const segments: (string | JSX.Element)[] = [];
 
 			if (fileData.dates) {
-				// 본문이 작성일 이후에 바뀐 경우에만 updated, 아니면 created
+				// 작성일은 항상, 수정일은 본문이 작성일 이후에 바뀐 경우에만 함께 표시
 				const { created, modified } = fileData.dates;
-				const updated =
-					options.showModifiedTime &&
-					modified.toDateString() !== created.toDateString();
 				segments.push(
 					<span>
-						{updated ? "updated" : "created"}:{" "}
-						<DateComponent
-							date={updated ? modified : created}
-							locale={cfg.locale}
-						/>
+						created: <DateComponent date={created} locale={cfg.locale} />
 					</span>,
 				);
+				if (
+					options.showModifiedTime &&
+					modified.toDateString() !== created.toDateString()
+				) {
+					segments.push(
+						<span>
+							updated: <DateComponent date={modified} locale={cfg.locale} />
+						</span>,
+					);
+				}
 			}
 
 			// Display reading time if enabled
