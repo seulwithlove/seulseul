@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 자격증 취득 계획
-date: 2024-04-23
-description: SQLD 자격증을 준비하는 마음가짐과 공부 계획
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 자격증 취득 계획"
+tags: [backend, study]
+summary: "SQLD 자격증을 준비하는 마음가짐과 공부 계획"
+created: 2024-04-23
 ---
 
 

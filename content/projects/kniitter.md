@@ -1,7 +1,7 @@
 ---
 created: 2025-12-28, 22:55
 updated: 2025-12-28T22:55
-modified: 2026-11-29, 16:49
+modified: 2026-11-29, 17:54
 title: "kniitter"
 tags: [react, nextjs]
 stack: [nextjs, react-native]

@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 실전문제 오답노트 - PART 1 - CH1. 데이터 모델링의 이해
-date: 2024-05-23
-description: SQLD 5주차 공부 기록
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 실전문제 오답노트 - PART 1 - CH1. 데이터 모델링의 이해"
+tags: [backend, study]
+summary: "SQLD 5주차 공부 기록"
+created: 2024-05-23
 ---
 
 # SQLD - Week 5 - 실전문제 Part1 - 1. 데이터 모델링의 이해

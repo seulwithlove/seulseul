@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 리눅스 기초
-date: 2025-05-28
-description: SeSAC 영등포캠퍼스 풀스택 과정 공부 기록
-tags: sesac linux shell vim trouble-shooting
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "리눅스 기초"
+tags: [cs, trouble-shooting, study]
+summary: "SeSAC 영등포캠퍼스 풀스택 과정 공부 기록"
+created: 2025-05-28
 ---
 
 # 📚 Day 1 - linux

@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 PART 2 - CH2. SQL 활용
-date: 2024-05-16
-description: SQLD 4주차 공부 기록
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 PART 2 - CH2. SQL 활용"
+tags: [backend, study]
+summary: "SQLD 4주차 공부 기록"
+created: 2024-05-16
 ---
 
 # SQLD - Week 4 - Part2 - CH2. SQL 활용

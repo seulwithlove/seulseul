@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 - DB 환경세팅
-date: 2024-05-13
-description: SQLD 3주차 공부 기록
-tags: 자격증 sqld skill-stacking
-categories: study trouble-shooting
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 - DB 환경세팅"
+tags: [backend, trouble-shooting, study]
+summary: "SQLD 3주차 공부 기록"
+created: 2024-05-13
 ---
 
 # SQLD - Week 3 - 환경세팅

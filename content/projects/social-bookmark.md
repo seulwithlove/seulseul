@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14, 16:54
 updated: 2025-11-14T16:54
-modified: 2026-11-29, 16:51
+modified: 2026-11-29, 17:54
 title: "Social Bookmark Application"
 tags: [react, nextjs]
 stack: [nextjs, react]

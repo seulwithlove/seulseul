@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 노마드코더 React Native 101
-date: 2024-08-24
-description: Making React Native applications with Expo
-tags: react-native application
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "노마드코더 React Native 101"
+tags: [react, trouble-shooting, study]
+summary: "Making React Native applications with Expo"
+created: 2024-08-24
 ---
 
 # React Native

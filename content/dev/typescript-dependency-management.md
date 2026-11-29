@@ -1,14 +1,8 @@
 ---
-layout: post
-title: TypeScript 의존성 관리
-date: 2025-06-30
-description: SeSAC 영등포캠퍼스 풀스택 과정 공부 기록
-tags: sesac typescript
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "TypeScript 의존성 관리"
+tags: [typescript, study]
+summary: "SeSAC 영등포캠퍼스 풀스택 과정 공부 기록"
+created: 2025-06-30
 ---
 
 타입스크립트 공부를 시작했는데 npm으로 패키지들을 설치한다.<br> 파이썬은 패키지 버전 충돌때문에 매번 고생하기때문에 가상환경을 만들어서 버전별로 라이브러리간 충돌되지 않게 관리했던게 생각이 났다.<br>

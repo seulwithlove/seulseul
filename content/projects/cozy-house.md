@@ -1,7 +1,7 @@
 ---
 created: 2025-10-18, 14:46
 updated: 2025-10-18T14:46
-modified: 2026-11-29, 16:49
+modified: 2026-11-29, 17:52
 title: "포근한 집 Cozy House"
 tags: [ai]
 stack: [ai, python, fastapi, websocket, flutter]

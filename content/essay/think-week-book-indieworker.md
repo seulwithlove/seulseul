@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 인디워커, 이제 나를 위해 일합니다
-date: 2024-10-02
-description: 생각주간 첫번째 책 '인디워커'를 읽고 정리
-tags: think-week book 
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "인디워커, 이제 나를 위해 일합니다"
+tags: [writing, thinking]
+summary: "생각주간 첫번째 책 '인디워커'를 읽고 정리"
+created: 2024-10-02
 ---
 
 > 10/1 ~ 10/5 까지 Think Week 생각주간을 갖고 책과 팟캐스트 등에서 영감을 얻고, 깊이 생각하고, 정리

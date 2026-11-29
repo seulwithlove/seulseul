@@ -1,9 +1,13 @@
 ---
 created: 2026-03-12, 17:29
-modified: 2026-11-29, 16:49
-title: "Shadowpins [K-다크맵 투어]"
-tags: [frontend]
-stack: [webpage, feminism, vue]
+modified: 2026-11-29, 17:53
+title: "[Shadowpins] K-다크맵 투어"
+tags:
+  - frontend
+stack:
+  - webpage
+  - feminism
+  - vue
 memo: "포폴 정보 입력 필요: period, role, summary, github, demo (+ 관련 글에 project: 파일명 지정)"
 aliases:
   - devlog/projects/k-darkmap-tour

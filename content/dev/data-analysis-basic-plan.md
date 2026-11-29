@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 데이터분석 기초 공부 계획
-date: 2024-04-24
-description: 데이터분석 프로젝트를 시작하기 전 기초 공부 계획
-tags: 데이터분석 공공데이터 SeSAC
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "데이터분석 기초 공부 계획"
+tags: [study]
+summary: "데이터분석 프로젝트를 시작하기 전 기초 공부 계획"
+created: 2024-04-24
 ---
 
 [데이터분석 기초 공부 1]

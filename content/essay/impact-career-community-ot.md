@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 임팩트닷커리어 커뮤니티 OT 후기
-date: 2024-05-04
-description: 앞으로 임팩트닷커리어 커뮤니티 오리엔테이션을 참석하는 분들을 위한 생생한 참석 후기
-tags: impact.career social-impact community
-categories: diary
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "임팩트닷커리어 커뮤니티 OT 후기"
+tags: [thinking]
+summary: "앞으로 임팩트닷커리어 커뮤니티 오리엔테이션을 참석하는 분들을 위한 생생한 참석 후기"
+created: 2024-05-04
 ---
 
 >소셜임팩트를 가진 이, 모두 임팩트닷커리어 커뮤니티로!

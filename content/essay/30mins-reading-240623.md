@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 30분 읽기 모임 기록 - 6월 3주 
-date: 2024-06-23
-description: 30분 동안 "일간 이슬아 수필집"을 읽고 남은 작가의 문장과 나의 생각
-tags: reading books
-categories: diary
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "30분 읽기 모임 기록 - 6월 3주"
+tags: [writing, thinking]
+summary: "30분 동안 \"일간 이슬아 수필집\"을 읽고 남은 작가의 문장과 나의 생각"
+created: 2024-06-23
 ---
 
 # 책

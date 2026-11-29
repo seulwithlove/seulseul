@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 PART 2 - CH1. SQL 기본
-date: 2024-04-30
-description: SQLD 2주차 공부 기록 2
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 PART 2 - CH1. SQL 기본 (1)"
+tags: [backend, study]
+summary: "SQLD 2주차 공부 기록 2"
+created: 2024-04-30
 ---
 
 # SQLD - Week 2 - Part2 - CH1. SQL 기본

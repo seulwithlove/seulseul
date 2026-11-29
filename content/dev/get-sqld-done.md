@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 자격증 합격 후기
-date: 2024-06-22
-description: 대략 4주간의 SQLD 자격증 준비 기간과 시험 후기
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 자격증 합격 후기"
+tags: [backend, study]
+summary: "대략 4주간의 SQLD 자격증 준비 기간과 시험 후기"
+created: 2024-06-22
 ---
 
 # 취업 준비 첫번째 자격증 : SQLD ✅

@@ -1,14 +1,8 @@
 ---
-layout: post
-title: 더 시스템 How to Fall at Almost Everything and Still Win Big
-date: 2024-10-04
-description: 생각주간 세번째 책 '더 시스템'을 읽고 정리
-tags: think-week book 
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "더 시스템 How to Fall at Almost Everything and Still Win Big"
+tags: [writing, thinking]
+summary: "생각주간 세번째 책 '더 시스템'을 읽고 정리"
+created: 2024-10-04
 ---
 
 > 10/1 ~ 10/5 까지 Think Week 생각주간을 갖고 책과 팟캐스트 등에서 영감을 얻고, 깊이 생각하고, 정리

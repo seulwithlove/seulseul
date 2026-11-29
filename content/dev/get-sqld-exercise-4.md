@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 실전문제 오답노트 - PART 2 - CH3. 관리구문
-date: 2024-05-22
-description: SQLD 5주차 공부 기록
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 실전문제 오답노트 - PART 2 - CH3. 관리구문"
+tags: [backend, study]
+summary: "SQLD 5주차 공부 기록"
+created: 2024-05-22
 ---
 
 # SQLD - Week 5 - 실전문제 Part2 - 3. 관리구문

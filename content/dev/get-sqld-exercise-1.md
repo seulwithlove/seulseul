@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 실전문제 오답노트 - PART 2 - CH1. SQL 기본
-date: 2024-05-19
-description: SQLD 4주차 공부 기록
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 실전문제 오답노트 - PART 2 - CH1. SQL 기본"
+tags: [backend, study]
+summary: "SQLD 4주차 공부 기록"
+created: 2024-05-19
 ---
 
 # SQLD - Week 4 - 실전문제 Part2 - 1. SQL 기본

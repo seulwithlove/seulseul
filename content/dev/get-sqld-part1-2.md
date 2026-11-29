@@ -1,14 +1,8 @@
 ---
-layout: post
-title: SQLD 공부 PART 1 - CH2. 데이터 모델과 SQL
-date: 2024-04-29
-description: SQLD 2주차 공부 기록 1
-tags: 자격증 sqld skill-stacking
-categories: study
-giscus_comments: true
-related_posts: false
-toc:
-  sidebar: left
+title: "SQLD 공부 PART 1 - CH2. 데이터 모델과 SQL"
+tags: [backend, study]
+summary: "SQLD 2주차 공부 기록 1"
+created: 2024-04-29
 ---
 
 
