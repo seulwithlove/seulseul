@@ -80,7 +80,7 @@ export const validateAsync = async <T extends z.ZodObject>(
 - `string` : server side에서 일반 문자열 형태로 받을수도 있음
 - `unknown` : 아직 명확히 정해지지 않은 타입
 	- 외부에서 어떤 값이 들어올수도 있다는 가능성을 열어둠
-이렇게 여러 타입을 작성해두면, <br>
+이렇게 여러 타입을 작성해두면, 
 *"이 값은 최소한 `FormDataEntryValue`, `string`, 혹은 그 밖의 어떤 값(unknown)일수 있다"* 는 의도를 명시하게 됨
 
 - `unknown`하나만 남겨둔다면,

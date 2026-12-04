@@ -86,7 +86,7 @@ export const {
 	- header와 cookies를 내려줄수 있음 
 
 > 정리하면,
-> 	NextAuth의 `signOut`함수는 Server API를 호출하기 때문에 client에서 직접 호출할수 없음! <br>
+> 	NextAuth의 `signOut`함수는 Server API를 호출하기 때문에 client에서 직접 호출할수 없음! 
 > 	👉 Client side에서 Server API를 호출하면 안됨!
 
 ---

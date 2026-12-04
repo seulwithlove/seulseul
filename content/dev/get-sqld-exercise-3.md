@@ -759,7 +759,7 @@ created: 2024-05-21
 - ROLLUP, CUBE, GROUPING SETS 함수가 리턴하는 NULL과 일반 NULL을 구분하기 위해 사용
     - 위 함수들이 리턴하는 NULL은 column placeholder 역할을 함
 - 하지만 이 설명은 뭔가 복잡함. 그래서 대부분 아래처럼 정의하는 듯함. 직관적으로 이해는 되지만 어쨌든 GROUPING 함수의 용도를 잘 기억하자!
-<br>
+
 - GROUP BY 결과로 "NULL이 생성된 경우" 1을 리턴하는 함수
   - GROUP BY 결과에 NULL이 있으면 : 1
 - GROUP BY 절 필수!

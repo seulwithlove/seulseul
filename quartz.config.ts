@@ -72,6 +72,9 @@ const config: QuartzConfig = {
 			}),
 			Plugin.ObsidianFlavoredMarkdown({ enableInHtmlEmbed: false }),
 			Plugin.GitHubFlavoredMarkdown(),
+			Plugin.BlankLines(),
+			// Enter 한 번 = 줄바꿈 (Obsidian 과 동일)
+			Plugin.HardLineBreaks(),
 			Plugin.TableOfContents(),
 			Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
 			Plugin.Description(),

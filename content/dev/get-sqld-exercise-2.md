@@ -1159,7 +1159,6 @@ SELECT 윈도우함수(대상) OVER([PARTITION BY 컬럼]
 	- 행을 이어나갈 조건 
 - ORDER SIBLINGS BY 컬럼 : 같은 LEVEL 일 경우 정렬 수행
 
-<br>
 
 - DESC : 내림차순 
     - 큰 → 작은

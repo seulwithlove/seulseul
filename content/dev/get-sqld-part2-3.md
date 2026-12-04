@@ -13,7 +13,6 @@ created: 2024-05-17
 ## 1. DML (Data Manipulation Language)
 - 데이터 수정어
 - 반드시 commit(저장), rollback(취소)으로 transaction 제어해야함!!
-<br>
 
 ### INSERT
 - 한 번에 한 행만 입력
@@ -137,7 +136,7 @@ ALTER TABLE 테이블명 ADD 컬럼명 데이터타입 [DEFAULT] [제약조건];
 
 #### 2. MODIFY 변경
 - 여러 컬럼 동시 변경 가능
-<br>
+
 - 컬럼 사이즈
 - 데이터타입
   - 빈 컬럼인 경우 데이터 타입 변경 가능

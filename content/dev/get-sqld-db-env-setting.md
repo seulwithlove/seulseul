@@ -9,8 +9,8 @@ created: 2024-05-13
 - 주피터노트북에서 PostgreSQL 패키지 *psycopg2-binary*를 활용해 SQL을 사용하도록 환경세팅
   - 참고자료 : [Jetbrain tutorial](https://datalore.jetbrains.com/report/static/0k5R4AZgfYFgpwZkcb3f7G/F4dVZDGdekdgiJ8PKPUQ4w), [Blog - 곰탱푸닷컴](https://www.bearpooh.com/147), [Youtube - Tech with Byron](https://www.youtube.com/watch?v=le_GyH6kZTo)
 - Mac에서 Oracle DB 사용하도록 환경 세팅
-  - 참고자료 :<br>
-  Blog - [함함ː](https://intheham.tistory.com/23), [사자](https://velog.io/@devsaza/M1-M2-Mac-OS%EC%97%90%EC%84%9C-Oracle-DB-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0), [Shane's planet](https://shanepark.tistory.com/), [wheezy](https://velog.io/@wheezy_han/DBeaver), [김상웅](https://velog.io/@sangwoong/Database-DBeaver), <br>
+  - 참고자료 :
+  Blog - [함함ː](https://intheham.tistory.com/23), [사자](https://velog.io/@devsaza/M1-M2-Mac-OS%EC%97%90%EC%84%9C-Oracle-DB-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0), [Shane's planet](https://shanepark.tistory.com/), [wheezy](https://velog.io/@wheezy_han/DBeaver), [김상웅](https://velog.io/@sangwoong/Database-DBeaver), 
   DBeaver Community
 - 책 <2023 유선배 SQL개발자(SQLD) 과외노트>로 기본 이론 단권화
   - 챕터 3 정리
@@ -54,7 +54,7 @@ created: 2024-05-13
 
   docker pull jaspeen/oracle-xe-11g
   ```
-  ![Screenshot 2024-05-13 at 22 14 22](https://github.com/seulwithlove/seulwithlove/assets/140625136/b61452e2-43fd-42cf-88e7-a0b1c36f98fc)<br>
+  ![Screenshot 2024-05-13 at 22 14 22](https://github.com/seulwithlove/seulwithlove/assets/140625136/b61452e2-43fd-42cf-88e7-a0b1c36f98fc)
   ![Screenshot 2024-05-13 at 22 14 55](https://github.com/seulwithlove/seulwithlove/assets/140625136/a736c513-bc5e-45f0-91e2-17d8e03a9ed7)
 
 2. 도커 컨테이너 생성
@@ -100,10 +100,10 @@ created: 2024-05-13
 
 ### 👉 Oracle DB - DBeaver 연결
 - 위의 가이드대로 연결했다면, 
-  > Host: localhost<br>
-  > Port: 1521<br>
-  > Database: xe<br>
-  > Username: system<br>
+  > Host: localhost
+  > Port: 1521
+  > Database: xe
+  > Username: system
   > Password: oracle
 - Test Connection 눌러서 연결 확인후 Finish! 
 - Query Console을 열어서 테스트해보면 잘 실행이 된다🥳

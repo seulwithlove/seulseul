@@ -28,7 +28,7 @@ tags: [sql, backend]
 
 
 > [!example] 예시 2. INSERT 상황에서:
-> ❌ NOT NULL 컬럼을 빠뜨리고 insert해서 500 에러<br>
+> ❌ NOT NULL 컬럼을 빠뜨리고 insert해서 500 에러
 > ❌ timestamp 컬럼에 string 넣어서 에러
 >- 백엔드와 스키마가 불일치 하는 경우 발생
 >
@@ -78,7 +78,7 @@ tags: [sql, backend]
 	- optimistic lock / pessimistic lock
 
 > [!example] 예시 5. A, B가 동시에 같은 글을 편집:
-> A가 먼저 저장: 성공<br>
+> A가 먼저 저장: 성공
 > B가 뒤늦게 저장 : A의 변경 내용이 사라짐
 > - 기본 CRUD는 '마지막에 저장한 사람 승리' 방식이라 충돌을 막지 못함
 > 
@@ -94,8 +94,8 @@ tags: [sql, backend]
 - 🔑  중요개념 : index 전략
 
 > [!example] 예시 6. 성능 관련:
-> ❌ 특정 페이지가 갑자기 느려짐<br>
-> ❌ LIMIT 10인데도 로딩이 오래 걸림<br>
+> ❌ 특정 페이지가 갑자기 느려짐
+> ❌ LIMIT 10인데도 로딩이 오래 걸림
 > ❌ N+1 문제로 쿼리가 100번 이상 날아감
 > - WHERE, JOIN에 쓰는 컬럼에 인덱스가 없기 때문
 > - ORM에서 relation을 잘못 써서 쿼리가 여러번 실행됨

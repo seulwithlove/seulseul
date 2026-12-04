@@ -2,7 +2,11 @@
 @use "./variables.scss" as *;
 
 // 홈 본문: mwalton.me (소개 → graph·backlinks) / 그 외 구성·글꼴: blog.ohsemin.com
-$column: 750px;
+$column: 760px;
+$toc: 230px;
+$toc-gap: 3.5rem;
+// 넓은 화면: 본문 + 목차를 한 묶음으로 가운데 정렬 (본문은 왼쪽으로 치우침)
+$half-group: calc((#{$column} + #{$toc-gap} + #{$toc}) / 2);
 
 // 전체 크기 기준: rem 단위(menu·meta 등)도 같이 커짐
 html {
@@ -108,6 +112,8 @@ article {
   }
   h2 {
     font-size: 1.44em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid var(--lightgray);
   }
   h3 {
     font-size: 1.2em;
@@ -235,13 +241,18 @@ footer a {
 }
 
 @media all and #{$desktop} {
+  .page {
+    margin-left: calc(50% - #{$half-group} - 1rem);
+    margin-right: auto;
+  }
+
   body:not([data-slug="index"]) .page > #quartz-body .sidebar.right > .toc {
     display: flex;
     position: fixed;
-    top: 8rem;
-    left: calc(50% + #{$column} / 2 + 1.5rem);
-    width: min(220px, calc(50vw - #{$column} / 2 - 2.5rem));
-    max-height: calc(100vh - 10rem);
+    top: 9rem;
+    left: calc(50% - #{$half-group} + #{$column} + #{$toc-gap});
+    width: $toc;
+    max-height: calc(100vh - 11rem);
   }
 }
 
@@ -264,4 +275,14 @@ body[data-slug="index"] article {
     width: 100%;
     margin: 2rem auto;
   }
+}
+
+// 본문의 <font color="#397C65">: dark mode 에서는 같은 계열의 밝은 색
+:root[saved-theme="dark"] font[color="#397C65" i] {
+  color: #7cc4a8;
+}
+
+// 빈 줄이 있는 list 도 간격은 빈 줄 위치에만 (plugins/transformers/blankLines.ts)
+article li > p {
+  margin: 0;
 }
