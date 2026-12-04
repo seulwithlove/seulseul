@@ -28,4 +28,5 @@ export const keywords: string[] = [
   "retrospect",
   "career",
   "log",
+  "book",
 ]

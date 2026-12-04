@@ -20,7 +20,7 @@ const config: QuartzConfig = {
 		locale: "en-GB",
 		baseUrl: "seulwithlove.github.io/seulseul",
 		ignorePatterns: ["private", "templates", ".obsidian", "excalidraw/**", "temp"],
-		defaultDateType: "modified",
+		defaultDateType: "created",
 		theme: {
 			fontOrigin: "googleFonts",
 			cdnCaching: true,

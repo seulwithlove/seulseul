@@ -1,8 +1,10 @@
 ---
-title: "더 시스템 How to Fall at Almost Everything and Still Win Big"
-tags: [reading]
-summary: "생각주간 세번째 책 '더 시스템'을 읽고 정리"
-created: 2026-11-29, 17:50
+title: 더 시스템 How to Fall at Almost Everything and Still Win Big
+tags:
+  - reading
+  - book
+summary: 생각주간 세번째 책 '더 시스템'을 읽고 정리
+created: 2026-12-04, 14:28
 ---
 
 > 10/1 ~ 10/5 까지 Think Week 생각주간을 갖고 책과 팟캐스트 등에서 영감을 얻고, 깊이 생각하고, 정리

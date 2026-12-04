@@ -3,7 +3,9 @@ created: 2025-12-08, 14:00
 updated: 2025-12-08T14:00
 modified: 2026-11-29, 16:49
 title: 공부가 되는 글쓰기  쓰기는 배움의 도구다
-tags: [reading]
+tags:
+  - reading
+  - book
 ---
 # [공부가 되는 글쓰기 _ 쓰기는 배움의 도구다](https://product.kyobobook.co.kr/detail/S000001863155)
 - 윌리엄 진서 지음
