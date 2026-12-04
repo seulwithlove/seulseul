@@ -60,3 +60,52 @@ p.post-summary {
   margin: 1rem 0 0;
   color: var(--gray);
 }
+
+ul.tag-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 1.5rem 0;
+
+  & > li.tag-row {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr) auto;
+    gap: 0 1rem;
+    align-items: baseline;
+    margin: 0;
+    padding: 0.6rem 0;
+
+    h3,
+    p {
+      margin: 0;
+    }
+    h3 {
+      font-size: 1.1rem;
+    }
+    h3 > a.internal {
+      background: transparent;
+      padding: 0;
+      color: var(--dark);
+
+      &:hover {
+        color: var(--secondary);
+      }
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+    .meta-tags {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.25rem;
+      font-size: 0.85rem;
+    }
+    .meta-tags a.internal {
+      margin: 0;
+      padding: 0 0.5rem;
+      border-radius: 6px;
+      background: var(--highlight);
+    }
+  }
+}

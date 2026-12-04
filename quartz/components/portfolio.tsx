@@ -64,6 +64,27 @@ export const PostRow = (props: {
   )
 }
 
+/** tag page 의 한 줄: 날짜 | 제목 | tag (오른쪽 정렬, 세로) */
+export const TagRow = ({
+  page,
+  from,
+  cfg,
+}: {
+  page: QuartzPluginData
+  from: FullSlug
+  cfg: GlobalConfiguration
+}) => (
+  <li class="tag-row">
+    <p class="meta">{page.dates && <Date date={getDate(cfg, page)!} locale={cfg.locale} />}</p>
+    <h3>
+      <a href={resolveRelative(from, page.slug!)} class="internal">
+        {page.frontmatter?.title}
+      </a>
+    </h3>
+    <TagLinks tags={tagsOf(page)} from={from} />
+  </li>
+)
+
 export const ProjectList = (props: { projects: QuartzPluginData[]; from: FullSlug }) => (
   <ul class="post-list">
     {props.projects.map((p) => (

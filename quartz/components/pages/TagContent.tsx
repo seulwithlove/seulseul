@@ -9,7 +9,7 @@ import { i18n } from "../../i18n"
 import { ComponentChildren } from "preact"
 import { concatenateResources } from "../../util/resources"
 import portfolioStyle from "../styles/portfolio.scss"
-import { PostRow, postsOf, tagsOf } from "../portfolio"
+import { TagRow, postsOf, tagsOf } from "../portfolio"
 
 interface TagContentOptions {
   sort?: SortFn
@@ -117,9 +117,9 @@ export default ((opts?: Partial<TagContentOptions>) => {
           <article class={classes}>{content}</article>
           <div class="page-listing">
             <p>{i18n(cfg.locale).pages.tagContent.itemsUnderTag({ count: pages.length })}</p>
-            <ul class="post-list">
+            <ul class="tag-list">
               {pages.map((page) => (
-                <PostRow page={page} from={slug} cfg={cfg} />
+                <TagRow page={page} from={slug} cfg={cfg} />
               ))}
             </ul>
           </div>
