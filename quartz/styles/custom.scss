@@ -73,12 +73,36 @@ body {
   }
 }
 
+// type scale: minor third (1.2), base = body 17px
 article {
   h1,
   h2,
-  h3 {
-    line-height: 1.45;
+  h3,
+  h4,
+  h5,
+  h6 {
+    line-height: 1.4;
+    margin: 1.6em 0 0.6em;
   }
+  h1 {
+    font-size: 1.728em;
+  }
+  h2 {
+    font-size: 1.44em;
+  }
+  h3 {
+    font-size: 1.2em;
+  }
+  h4,
+  h5,
+  h6 {
+    font-size: 1em;
+  }
+}
+
+.page-header .article-title {
+  font-size: 2.074rem;
+  line-height: 1.3;
 }
 
 li.section-li .desc > h3 {

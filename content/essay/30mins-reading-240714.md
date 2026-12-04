@@ -2,7 +2,8 @@
 title: "30분 읽기 모임 기록 - 7월 2주"
 tags: [writing, thinking]
 summary: "30분 동안 \"일간 이슬아 수필집\"을 읽고 남은 문장과 생각"
-created: 2024-07-14
+created: 2026-11-29, 17:50
+modified: 2026-12-04, 13:13
 ---
 
 # 책

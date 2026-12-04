@@ -1,7 +1,7 @@
 ---
 created: 2025-11-23, 22:26
 updated: 2025-11-23T22:26
-modified: 2026-11-29, 16:49
+modified: 2026-12-04, 13:13
 title: "meet me - <2025 OFF THE RECORD> 전시 회고"
 tags: [writing, thinking]
 aliases:

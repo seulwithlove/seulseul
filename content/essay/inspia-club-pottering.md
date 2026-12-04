@@ -2,7 +2,8 @@
 title: "INSPIA CLUB 02 - ‘인스피아식 독서/쓰기’에 대한 해찰"
 tags: [writing, thinking]
 summary: "뉴스레터 인스피아 읽고 쓰기"
-created: 2025-07-20
+created: 2026-11-29, 17:50
+modified: 2026-12-04, 13:13
 ---
 
 ## 인스피아클럽 02 
