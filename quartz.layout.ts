@@ -42,10 +42,7 @@ export const defaultContentPageLayout: PageLayout = {
 	left: headerRow,
 	// 홈: graph·backlinks (mwalton.me) / 그 외: 목차 (blog.ohsemin.com)
 	right: [
-		Component.ConditionalRender({
-			component: Component.Graph(),
-			condition: (page) => page.fileData.slug === "index",
-		}),
+		// graph view 숨김: Component.Graph({ localGraph: { depth: -1 } }), 홈 조건
 		Component.ConditionalRender({
 			component: Component.Backlinks(),
 			condition: (page) => page.fileData.slug === "index",

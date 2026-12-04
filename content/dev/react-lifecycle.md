@@ -4,8 +4,6 @@ updated: 2025-11-14T16:52
 title: "React lifecycle"
 tags: [react]
 memo: "중복 의심: 내용이 거의 없는 스텁 → react 에 통합 검토"
-aliases:
-  - devlog/study-notes/react-lifecycle
 ---
 # React lifecycle  📝
 

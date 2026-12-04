@@ -3,8 +3,6 @@ created: 2026-09-07, 20:03
 modified: 2026-11-29, 16:49
 title: "그냥 안아볼 것"
 tags: [log]
-aliases:
-  - thinklog/30mins-writing-01
 ---
 # 그냥 안아볼 것
 

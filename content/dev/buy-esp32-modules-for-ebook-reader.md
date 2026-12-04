@@ -6,9 +6,6 @@ summary: 내 손으로 E-Book 리더기 만들기 첫단계
 project: esp32-ebook-reader
 draft: true
 ---
-<!-- tags: keywords.config.ts 의 key 중 1~4개 (react, nextjs, typescript, backend, frontend, cs, trouble-shooting, ai, startup, writing, thinking, study) -->
-<!-- 저장 위치: dev/ · ai-ethics/ · startup/ · essay/ 중 하나 (하위 폴더 X) -->
-<!-- project: 관련 프로젝트 파일명 (예: kniitter) / summary: 목록·검색에 쓸 한 줄 요약 (둘 다 선택) -->
 
 > 알리익스프레스 블랙프라이데이 마감일을 잊고 있다가 마감 20분 전 필요한 기본 부품을 장바구니에 담고, 마감 4분전 결제완료!
 

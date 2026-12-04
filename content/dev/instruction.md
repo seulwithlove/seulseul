@@ -4,8 +4,6 @@ updated: 2025-12-06T11:01
 modified: 2026-05-23, 16:08
 title: "명령어 Instruction"
 tags: [cs]
-aliases:
-  - devlog/study-notes/instruction
 ---
 # 명령어 Instruction
 - [혼자 공부하는 컴퓨터 구조+운영체제-강민철](https://product.kyobobook.co.kr/detail/S000061584886?gt_network=g&gt_keyword=&gt_target_id=dsa-1974044871038&gt_campaign_id=9979905549&gt_adgroup_id=132556570510) 책 내용 정리

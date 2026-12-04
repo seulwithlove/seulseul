@@ -5,8 +5,6 @@ modified: 2026-11-29, 16:53
 title: "CPU 작동원리"
 tags: [cs]
 memo: "중복 의심: computer-architecture 와 통합 검토"
-aliases:
-  - devlog/study-notes/cpu-how-does-a-cpu-work
 ---
 # CPU 작동원리
 - [혼자 공부하는 컴퓨터 구조+운영체제-강민철](https://product.kyobobook.co.kr/detail/S000061584886?gt_network=g&gt_keyword=&gt_target_id=dsa-1974044871038&gt_campaign_id=9979905549&gt_adgroup_id=132556570510)

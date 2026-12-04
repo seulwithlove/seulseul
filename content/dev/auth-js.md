@@ -5,8 +5,6 @@ modified: 2026-05-23, 16:31
 title: "Auth.js"
 tags: [backend]
 memo: "관련 노트: nextauth-server-action 과 NextAuth 주제 겹침 → 통합 또는 상호 링크 검토"
-aliases:
-  - devlog/study-notes/auth-js
 ---
 # Auth.js  📝
 

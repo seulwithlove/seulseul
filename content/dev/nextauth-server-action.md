@@ -5,8 +5,6 @@ modified: 2026-05-23, 16:04
 title: "headers was called outside a request scope"
 tags: [nextjs, trouble-shooting]
 memo: "관련 노트: auth-js 와 NextAuth 주제 겹침 → 통합 또는 상호 링크 검토"
-aliases:
-  - devlog/study-notes/nextauth-server-action
 ---
 # `headers was called outside a request scope`
 - Next.js 
@@ -140,3 +138,8 @@ export default function SignOutButton() {
 ## Reference
 - [Auth.js docs](https://authjs.dev/getting-started/session-management/login?framework=Next.js)
 - [Next.js Blog - Middleware ](https://nextjs.org/blog/next-15-5#nodejs-middleware-stable)
+
+## 관련 글
+
+- [[nextjs-server-action]]
+- [[auth-js]]

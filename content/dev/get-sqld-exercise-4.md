@@ -59,4 +59,6 @@ created: 2024-05-22
 	- NUMBER → VARCHAR2
 	- DATE → VARCHAR2
 
+## 관련 글
 
+- [[get-sqld-part2-3]]

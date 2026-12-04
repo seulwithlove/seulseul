@@ -4,8 +4,6 @@ updated: 2025-11-23T22:26
 modified: 2026-12-04, 13:13
 title: "meet me - <2025 OFF THE RECORD> 전시 회고"
 tags: [retrospect]
-aliases:
-  - thinklog/meetme-offtherecord-2025
 ---
 # meet me - <2025 OFF THE RECORD> 전시 회고
 - [meet me 밑미 오프더레코드 전시](https://www.nicetomeetme.kr/products/01k8zhbp3x1nxaentk67aqn3m5)

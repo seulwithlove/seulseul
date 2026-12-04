@@ -6,8 +6,6 @@ title: "Social Bookmark Application"
 tags: [react, nextjs]
 stack: [nextjs, react]
 memo: "포폴 정보 입력 필요: period, role, summary, github, demo (+ 관련 글에 project: 파일명 지정)"
-aliases:
-  - devlog/projects/social-bookmark
 ---
 # Social Bookmark Application
 > Next.js(App Router), Prisma 기반 **풀스택 개발** 학습

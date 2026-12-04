@@ -2,10 +2,9 @@
 created: 2025-10-14, 17:03
 updated: 2025-10-14T17:03
 modified: 2026-11-29, 16:49
-title: "인스피아 - 진짜로 필터버블이 문제인가?"
-tags: [reading]
-aliases:
-  - thinklog/inspia-filterbuble
+title: 인스피아 - 진짜로 필터버블이 문제인가?
+tags:
+  - reading
 ---
 > *삼월의 사월* - 프로젝트 1 - 슬슬펍펍
 # 인스피아 - 진짜로 필터버블이 문제인가?
@@ -64,3 +63,7 @@ aliases:
 
 ## 찾아보기
 - 감정사회학자 (앨리 러셀 혹실드)
+
+## 관련 글
+
+- [[inspia-club-pottering]]

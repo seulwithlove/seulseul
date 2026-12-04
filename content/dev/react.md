@@ -2,11 +2,10 @@
 created: 2025-11-29, 21:45
 updated: 2025-11-29T21:45
 modified: 2026-11-29, 16:46
-title: "React"
-tags: [react]
+title: React
+tags:
+  - react
 memo: "중복 의심: react-hooks 와 hooks 내용 겹침 → 통합 또는 상호 링크 검토"
-aliases:
-  - devlog/study-notes/react
 ---
 # React 📝
 
@@ -78,7 +77,8 @@ aliases:
 - `Button` + NextAuth의 `signOut()` → JS 함수 호출을 통해 **API 요청 → 후처리**를 할 수 있음
 	- 예: 로그아웃 후 리다이렉트, 알림 띄우기 등
 
+## 관련 글
 
-
-
-
+- [[react-hooks]]
+- [[react-lifecycle]]
+- [[react-foundation-course]]

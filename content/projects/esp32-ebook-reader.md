@@ -2,7 +2,6 @@
 title: ESP32 모듈 - Ebook 리더기
 tags:
   - hardware
-  - dev
 period:
 role:
 stack: []

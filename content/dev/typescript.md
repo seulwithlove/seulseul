@@ -4,8 +4,6 @@ updated: 2025-10-18T14:48
 modified: 2026-05-23, 16:08
 title: "TypeScript"
 tags: [typescript]
-aliases:
-  - devlog/study-notes/typescript
 ---
 # TypeScript 📝
 
@@ -97,3 +95,8 @@ export const validateAsync = async <T extends z.ZodObject>(
 
 # 찾아보기
 - [ ] 
+
+## 관련 글
+
+- [[typescript-dependency-management]]
+- [[prisma-type-error]]

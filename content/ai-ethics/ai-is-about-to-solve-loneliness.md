@@ -4,8 +4,6 @@ updated: 2025-10-14T17:03
 modified: 2026-03-12, 17:18
 title: "AI Ethics Study Note #1 - 외로움과 챗봇"
 tags: [relationship]
-aliases:
-  - buildlog/ai-is-about-to-solve-loneliness
 ---
 > *삼월의 사월* - 프로젝트 1 - 슬슬펍펍
 # AI Ethics Study Note #1 - 외로움과 챗봇

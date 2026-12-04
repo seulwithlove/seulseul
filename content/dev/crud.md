@@ -4,8 +4,6 @@ updated: 2025-12-02T10:29
 modified: 2026-05-23, 16:05
 title: "CRUD 에서 중요한 포인트는 뭘까?"
 tags: [sql, backend]
-aliases:
-  - devlog/study-notes/crud
 ---
 # CRUD 에서 중요한 포인트는 뭘까?
 - 백엔드 관련 직무 면접에서는 CRUD를 할줄 아느냐는 질문이 기본이라고 한다.

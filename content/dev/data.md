@@ -3,8 +3,6 @@ created: 2025-10-14T16:38
 updated: 2025-12-06T11:51
 title: "데이터 data"
 tags: [cs]
-aliases:
-  - devlog/study-notes/data
 ---
 # 데이터 data
 - [혼자 공부하는 컴퓨터 구조+운영체제-강민철](https://product.kyobobook.co.kr/detail/S000061584886?gt_network=g&gt_keyword=&gt_target_id=dsa-1974044871038&gt_campaign_id=9979905549&gt_adgroup_id=132556570510)

@@ -1,10 +1,8 @@
 ---
-created: 2025-10-10T18:08
+created: 2026-12-04, 14:28
 updated: 2025-12-01T22:22
 title: "Next.js"
 tags: [nextjs]
-aliases:
-  - devlog/study-notes/nextjs
 ---
 # Next.js  📝
 
@@ -148,3 +146,10 @@ export default function Page() {
 - [ ] WS / WAS
 	- Edge : auth 함수
 	- Node : signIn, signOut 함수
+
+## 관련 글
+
+- [[react]]
+- [[nextjs-learn]]
+- [[nextjs-runtime]]
+- [[nextjs-server-action]]

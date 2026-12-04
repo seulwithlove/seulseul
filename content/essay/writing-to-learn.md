@@ -4,8 +4,6 @@ updated: 2025-12-08T14:00
 modified: 2026-11-29, 16:49
 title: 공부가 되는 글쓰기  쓰기는 배움의 도구다
 tags: [reading]
-aliases:
-  - thinklog/writing-to-learn
 ---
 # [공부가 되는 글쓰기 _ 쓰기는 배움의 도구다](https://product.kyobobook.co.kr/detail/S000001863155)
 - 윌리엄 진서 지음
@@ -31,3 +29,7 @@ aliases:
 # 찾아보기
 - [The Non Sequitur of the "Dependence Effect" - F.A. Hayek](https://www.jstor.org/stable/1055533?read-now=1&seq=1)
 - [생각의 완성 - 빈센트 라이언 루기에로](https://product.kyobobook.co.kr/detail/S000001105988)
+
+## 관련 글
+
+- [[inspia-club-pottering]]

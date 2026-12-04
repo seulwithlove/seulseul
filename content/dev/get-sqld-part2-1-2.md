@@ -244,3 +244,7 @@ created: 2024-05-14
   ON table1.column_name = table2.column_name
   WHERE condition;
   ```
+
+## 관련 글
+
+- [[get-sqld-part2-2]]

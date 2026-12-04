@@ -1163,3 +1163,7 @@ SELECT 윈도우함수(대상) OVER([PARTITION BY 컬럼]
 
 - DESC : 내림차순 
     - 큰 → 작은
+
+## 관련 글
+
+- [[get-sqld-part2-2]]

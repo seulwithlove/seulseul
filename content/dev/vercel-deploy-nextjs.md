@@ -4,8 +4,6 @@ updated: 2025-12-28T22:51
 modified: 2026-03-12, 17:29
 title: "Vercel로 프로젝트 배포 중 생긴 에러상황들"
 tags: [nextjs, trouble-shooting]
-aliases:
-  - devlog/study-notes/vercel-deploy-nextjs
 ---
 # Vercel로 프로젝트 배포 중 생긴 에러상황들
 
@@ -71,3 +69,7 @@ Vercel의 Production Branch가 main으로 설정되어 있는데, 실제로는 d
 ## 참고 링크
 - [Vercel 공식 문서](https://vercel.com/docs/deployments/troubleshoot-a-build)
 - [Prisma 마이그레이션 가이드](https://vercel.com/docs/postgres)
+
+## 관련 글
+
+- [[nextjs]]

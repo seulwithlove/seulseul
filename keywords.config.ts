@@ -6,7 +6,6 @@
 export const topics: { key: string; label: string }[] = [
   { key: "dev", label: "dev" },
   { key: "ai-ethics", label: "ai-ethics" },
-  { key: "startup", label: "startup" },
   { key: "essay", label: "essay" },
 ]
 

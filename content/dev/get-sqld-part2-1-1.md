@@ -130,3 +130,6 @@ created: 2024-04-30
 				WHERE B.BAND_CODE = BM.BAND_CODE;
 			```
 
+## 관련 글
+
+- [[get-sqld-part2-1-2]]

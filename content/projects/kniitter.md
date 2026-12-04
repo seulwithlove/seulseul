@@ -6,8 +6,6 @@ title: "kniitter"
 tags: [react, nextjs]
 stack: [nextjs, react-native]
 memo: "포폴 정보 입력 필요: period, role, summary, github, demo (+ 관련 글에 project: 파일명 지정)"
-aliases:
-  - devlog/projects/kniitter
 ---
 # [kniitter](https://kniitter.vercel.app/)
 > Next.js(App Router) + React Native 기반 **풀스택 프로젝트**
@@ -51,11 +49,11 @@ aliases:
 - 기간내에 구현해야할 기능을 정리하고 차례대로 구현함
 - 서버/클라이언트 컴포넌트를 분리해서 최대한 페이지 전체의 Client Side Rendering을 방지하려고 고민해봄
 
-### Problem 🔸
+#### Problem 🔸
 - 개발계획을 너무 여유있게 잡고 늦게 시작
 - 마감일이 다가오니 공부한 내용을 바탕으로 직접 코드를 짜기보다 바이브코딩으로 기능을 빨리 구현하고 디버깅하는 데에 집중하게 됨
 - 작은 기능 하나에 매몰되어 전체 우선순위를 잊고 작업함 
 
-### Try 🔷
+#### Try 🔷
 - AI코드 결과물 작동여부만 확인하는게 아니라 로직을 이해하고 사용하기
 - HTTP 통신상에서 전송되는 데이터를 보호하는 방법을 고민하고 적용

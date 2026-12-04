@@ -4,8 +4,6 @@ updated: 2025-12-04T15:54
 modified: 2026-05-23, 16:10
 title: "브라우저 렌더링 파이프"
 tags: [frontend]
-aliases:
-  - devlog/study-notes/browser-rendering-pipe
 ---
 # 브라우저 렌더링 파이프
 > 브라우저가 웹 페이지를 화면에 표시하기 위해 거치는 과정

@@ -115,6 +115,8 @@ export default (() => {
 
 				<link rel="icon" href={iconPath} />
 				<meta name="description" content={description} />
+				<meta name="robots" content="noai, noimageai" />
+				<meta name="tdm-reservation" content="1" />
 				<meta name="generator" content="Quartz" />
 
 				{css.map((resource) => CSSResourceToStyleElement(resource, true))}

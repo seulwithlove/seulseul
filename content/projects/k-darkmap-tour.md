@@ -9,8 +9,6 @@ stack:
   - feminism
   - vue
 memo: "포폴 정보 입력 필요: period, role, summary, github, demo (+ 관련 글에 project: 파일명 지정)"
-aliases:
-  - devlog/projects/k-darkmap-tour
 ---
 # Shadowpins [K-다크맵 투어]
 > 한국에서 발생하는 길거리 괴롭힘 사건을 수집·분류하여 웹 지도로 시각화한 서비스

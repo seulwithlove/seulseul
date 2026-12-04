@@ -4,8 +4,6 @@ updated: 2025-11-30T22:52
 title: "Next.js Learn"
 tags: [nextjs]
 memo: "중복 의심: 스텁 → react-foundation-course 와 통합 검토"
-aliases:
-  - devlog/study-notes/nextjs-learn
 ---
 # Next.js Learn 
 > Next.js 공식 페이지의 React, Next.js learn 문서를 가볍게 읽으면서 기본내용 복습

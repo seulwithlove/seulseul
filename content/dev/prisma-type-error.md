@@ -4,8 +4,6 @@ updated: 2025-11-14T16:52
 modified: 2026-05-23, 16:04
 title: "Type error : delete vs deleteMany"
 tags: [typescript, trouble-shooting]
-aliases:
-  - devlog/study-notes/prisma-type-error
 ---
 # Type error : `delete` vs `deleteMany`
 ### Problem

@@ -4,8 +4,13 @@
 // 홈 본문: mwalton.me (소개 → graph·backlinks) / 그 외 구성·글꼴: blog.ohsemin.com
 $column: 750px;
 
+// 전체 크기 기준: rem 단위(menu·meta 등)도 같이 커짐
+html {
+  font-size: 112.5%;
+}
+
 body {
-  font-size: 17px;
+  font-size: 19px;
   line-height: 1.7;
   word-break: keep-all;
   overflow-wrap: anywhere;
@@ -33,15 +38,29 @@ body {
       flex-wrap: wrap;
       align-items: center;
       gap: 1rem;
-      padding: 2rem 0 0.9rem;
+      padding: 1.5rem 0;
       border-bottom: 1px solid var(--lightgray);
 
       & > .site-nav {
         margin-right: auto;
       }
+      // 검색은 icon 만
       & > .search {
-        width: 10rem;
-        max-width: 100%;
+        flex-grow: 0;
+
+        & > .search-button {
+          background: none;
+          width: auto;
+
+          & > p {
+            display: none;
+          }
+          & svg {
+            width: 20px;
+            min-width: 20px;
+            margin: 0;
+          }
+        }
       }
     }
 
@@ -73,7 +92,7 @@ body {
   }
 }
 
-// type scale: minor third (1.2), base = body 17px
+// type scale: minor third (1.2), base = body size
 article {
   h1,
   h2,
@@ -147,17 +166,17 @@ li.post-row .meta .meta-tags::before {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.4rem 1.75rem;
+  gap: 0.4rem 1.9rem;
 
   .site-title {
     font-family: var(--titleFont);
-    font-size: 1.25rem;
+    font-size: 1.35rem;
     font-weight: 700;
   }
   ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.1rem;
+    gap: 1.2rem;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -166,8 +185,8 @@ li.post-row .meta .meta-tags::before {
     margin: 0;
   }
   li > a {
-    font-size: 0.95rem;
-    font-weight: 500;
+    font-size: 1rem;
+    font-weight: 400;
   }
 }
 
@@ -182,6 +201,18 @@ li.section-li .desc > h3 > a.internal {
   &:hover {
     color: var(--secondary);
   }
+}
+
+footer .usage-notice {
+  display: block;
+  flex-basis: 100%;
+  text-align: left;
+  margin-bottom: 1rem;
+  color: var(--gray);
+}
+
+footer .usage-notice span {
+  display: block;
 }
 
 footer a {

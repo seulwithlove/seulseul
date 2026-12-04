@@ -4,8 +4,6 @@ updated: 2025-12-22T16:27
 modified: 2026-11-29, 16:49
 title: "롱블랙"
 tags: [reading]
-aliases:
-  - thinklog/longblack
 ---
 # 롱블랙 
 - 매일 한 편의 글을 읽으며 문장을 고르고 생각 꺼내기

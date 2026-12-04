@@ -43,3 +43,7 @@ SQLD 자격증을 취득한 선배들의 팁을 나침반 삼아 계획을 세�
 - [youtube:시험후기/팁](https://www.youtube.com/watch?v=SoZOTt7UZI4)
 - [youtube:노랭이 문제풀이](https://www.youtube.com/playlist?list=PL_hDrax6_odulENm_BrLTbbzLQCWYYf__)
 
+## 관련 글
+
+- [[get-sqld-db-env-setting]]
+- [[get-sqld-done]]

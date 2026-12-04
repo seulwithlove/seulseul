@@ -4,8 +4,6 @@ updated: 2025-10-14T17:02
 modified: 2026-05-23, 16:03
 title: "바이브코딩 - 조승래 대표"
 tags: [seminar]
-aliases:
-  - buildlog/vibecoding-indielabs-seminar
 ---
 # 바이브코딩 - 조승래 대표
 

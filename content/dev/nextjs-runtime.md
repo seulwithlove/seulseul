@@ -1,10 +1,8 @@
 ---
-created: 2025-10-14T16:38
+created: 2026-11-29, 17:13
 updated: 2025-12-01T22:18
 title: "nextjs-runtime"
 tags: [nextjs]
-aliases:
-  - devlog/study-notes/nextjs-runtime
 ---
 # nextjs-runtime
 

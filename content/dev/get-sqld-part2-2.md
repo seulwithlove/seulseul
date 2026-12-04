@@ -2,7 +2,7 @@
 title: "SQLD 공부 PART 2 - CH2. SQL 활용"
 tags: [sql]
 summary: "SQLD 4주차 공부 기록"
-created: 2024-05-16
+created: 2026-12-04, 14:28
 ---
 
 # SQLD - Week 4 - Part2 - CH2. SQL 활용
@@ -309,7 +309,7 @@ created: 2024-05-16
 - `i*` / `i?` : i가 있거나 없거나
 - `\` : 기호의미 사용하지 않고 기호 자체를 사용하는 경우
   - e.g. `tel\)` : tel) 
-- [[:punct:]] : 특수기호
+- `[[:punct:]]` : 특수기호
 - `.+` : 엔터를 제외한 모든것
 - `^ ` : 공백을 제외한 모든것 = 단어
 <br>
@@ -326,6 +326,6 @@ created: 2024-05-16
   - WHERE 절에서만 사용
 - REGEXP_COUNT : 특정 패턴 횟수 반환
 
+## 관련 글
 
-
-
+- [[get-sqld-part2-3]]

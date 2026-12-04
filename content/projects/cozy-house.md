@@ -3,11 +3,9 @@ created: 2025-10-18, 14:46
 updated: 2025-10-18T14:46
 modified: 2026-11-29, 17:52
 title: "포근한 집 Cozy House"
-tags: [ai]
+tags: []
 stack: [ai, python, fastapi, websocket, flutter]
 memo: "포폴 정보 입력 필요: period, role, summary, github, demo (+ 관련 글에 project: 파일명 지정)"
-aliases:
-  - devlog/projects/cozy-house
 ---
 # 포근한 집 Cozy House
 > Computer Vision 활용 Flutter 어플리케이션

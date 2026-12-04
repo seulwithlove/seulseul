@@ -5,8 +5,6 @@ modified: 2026-05-23, 16:08
 title: "React Foundations"
 tags: [react]
 memo: "중복 의심: nextjs-learn(스텁)과 통합 검토"
-aliases:
-  - devlog/study-notes/react-foundation-course
 ---
 # React Foundations
 - Next.js - [React Foundation course](https://nextjs.org/learn/react-foundations) 

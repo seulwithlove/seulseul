@@ -1367,3 +1367,7 @@ created: 2024-05-21
 - `LAG (scalar_expression [, offset [, default ]]) OVER ( [ partition_by_clause ] order_by_clause)`
     - offset : The number of rows back from the current row from which to obtain a value. If not specified, the default is 1.
 - 출처 : [Geeksforgeeks](https://www.geeksforgeeks.org/sql-server-lag-function-overview/)
+
+## 관련 글
+
+- [[get-sqld-part2-2]]

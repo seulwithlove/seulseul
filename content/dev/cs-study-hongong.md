@@ -5,8 +5,6 @@ modified: 2026-11-29, 16:46
 title: "Computer Science"
 tags: [cs]
 memo: "중복 의심: 스텁 → computer-architecture 와 통합 검토"
-aliases:
-  - devlog/study-notes/cs-study-hongong
 ---
 # Computer Science
 
@@ -23,3 +21,10 @@ aliases:
 - [[data|2장 데이터]]
 - [[instruction|3장 명령어]]
 - [[cpu-how-does-a-cpu-work|4장 CPU 작동원리]]
+
+## 관련 글
+
+- [[computer-architecture]]
+- [[data]]
+- [[instruction]]
+- [[cpu-how-does-a-cpu-work]]
