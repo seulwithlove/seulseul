@@ -3,7 +3,7 @@ import { FullSlug, resolveRelative } from "../util/path"
 import { GlobalConfiguration } from "../cfg"
 import { byDateAndAlphabetical } from "./PageList"
 import { Date, getDate } from "./Date"
-import { topics } from "../../keywords.config"
+import { keywords, topics } from "../../keywords.config"
 
 /** 글이 속한 분야 폴더 key (분야 index 페이지 포함). 분야 밖이면 undefined */
 export const topicOf = (f: QuartzPluginData) =>
@@ -26,6 +26,21 @@ export const str = (v: unknown): string | undefined =>
 export const strList = (v: unknown): string[] =>
   Array.isArray(v) ? v.map(String) : typeof v === "string" && v.trim() ? [v.trim()] : []
 
+/** 등록된 tag 만: 본문의 color code 등이 hashtag 로 섞이는 것을 거름 */
+export const tagsOf = (f: QuartzPluginData) =>
+  strList(f.frontmatter?.tags).filter((t) => keywords.includes(t))
+
+/** tag 목록: 누르면 /tags/<tag> */
+export const TagLinks = ({ tags, from }: { tags: string[]; from: FullSlug }) => (
+  <span class="meta-tags">
+    {tags.map((t) => (
+      <a href={resolveRelative(from, `tags/${t}` as FullSlug)} class="internal">
+        #{t}
+      </a>
+    ))}
+  </span>
+)
+
 export const PostRow = (props: {
   page: QuartzPluginData
   from: FullSlug
@@ -35,7 +50,10 @@ export const PostRow = (props: {
   const summary = str(page.frontmatter?.summary)
   return (
     <li class="post-row">
-      <p class="meta">{page.dates && <Date date={getDate(cfg, page)!} locale={cfg.locale} />}</p>
+      <p class="meta">
+        {page.dates && <Date date={getDate(cfg, page)!} locale={cfg.locale} />}
+        {tagsOf(page).length > 0 && <TagLinks tags={tagsOf(page)} from={from} />}
+      </p>
       <h3>
         <a href={resolveRelative(from, page.slug!)} class="internal">
           {page.frontmatter?.title}

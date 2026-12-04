@@ -3,7 +3,7 @@ created: 2025-12-06, 11:33
 updated: 2025-12-06T11:33
 modified: 2026-05-23, 16:08
 title: "컴퓨터 구조"
-tags: [cs, study]
+tags: [cs]
 memo: "중복 의심: cs-study-hongong(스텁), cpu-how-does-a-cpu-work 와 통합 검토"
 aliases:
   - devlog/study-notes/computer-architecture

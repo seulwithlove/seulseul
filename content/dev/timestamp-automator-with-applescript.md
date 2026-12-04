@@ -1,6 +1,6 @@
 ---
 title: "맥OS에서 applescript를 활용해 타임스탬프 단축키로 추가하기"
-tags: [study]
+tags: [tooling]
 summary: "맥에서 단축키로 타임스탬프 추가하는 방법"
 created: 2024-07-14
 ---

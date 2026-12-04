@@ -1,6 +1,6 @@
 ---
 title: "TypeScript 의존성 관리"
-tags: [typescript, study]
+tags: [typescript]
 summary: "SeSAC 영등포캠퍼스 풀스택 과정 공부 기록"
 created: 2025-06-30
 ---

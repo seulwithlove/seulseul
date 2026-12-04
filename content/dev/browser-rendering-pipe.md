@@ -3,7 +3,7 @@ created: 2025-12-04, 15:54
 updated: 2025-12-04T15:54
 modified: 2026-05-23, 16:10
 title: "브라우저 렌더링 파이프"
-tags: [frontend, study]
+tags: [frontend]
 aliases:
   - devlog/study-notes/browser-rendering-pipe
 ---

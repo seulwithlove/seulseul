@@ -117,6 +117,27 @@ li.section-li .meta {
   color: var(--gray);
 }
 
+li.section-li .meta .meta-tags::before,
+li.post-row .meta .meta-tags::before {
+  content: "·";
+  margin: 0 0.4rem;
+}
+
+.meta-tags a.internal {
+  margin-right: 0.7rem;
+  padding: 0;
+  background: none;
+  font-weight: 400;
+  color: var(--gray);
+
+  &:last-child {
+    margin-right: 0;
+  }
+  &:hover {
+    color: var(--secondary);
+  }
+}
+
 .content-meta > span:not(:last-child)::after {
   content: "·";
   margin: 0 0.4rem;

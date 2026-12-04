@@ -1,6 +1,6 @@
 ---
 title: "SQLD 자격증 취득 계획"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 자격증을 준비하는 마음가짐과 공부 계획"
 created: 2024-04-23
 ---

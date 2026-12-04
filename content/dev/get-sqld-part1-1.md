@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 PART 1 - CH1. 데이터 모델링의 이해"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 1주차 공부 기록"
 created: 2024-04-28
 ---

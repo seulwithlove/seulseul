@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 - DB 환경세팅"
-tags: [backend, trouble-shooting, study]
+tags: [sql, trouble-shooting]
 summary: "SQLD 3주차 공부 기록"
 created: 2024-05-13
 ---

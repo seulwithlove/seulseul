@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 실전문제 오답노트 - PART 2 - CH1. SQL 기본"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 4주차 공부 기록"
 created: 2024-05-19
 ---

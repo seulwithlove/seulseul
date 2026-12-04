@@ -3,7 +3,7 @@ created: 2025-12-11, 18:44
 updated: 2025-12-11T18:44
 modified: 2026-11-29, 16:46
 title: "Computer Science"
-tags: [cs, study]
+tags: [cs]
 memo: "중복 의심: 스텁 → computer-architecture 와 통합 검토"
 aliases:
   - devlog/study-notes/cs-study-hongong

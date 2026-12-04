@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 PART 1 - CH2. 데이터 모델과 SQL"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 2주차 공부 기록 1"
 created: 2024-04-29
 ---

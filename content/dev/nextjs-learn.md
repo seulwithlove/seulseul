@@ -2,7 +2,7 @@
 created: 2025-11-30T22:34
 updated: 2025-11-30T22:52
 title: "Next.js Learn"
-tags: [study]
+tags: [nextjs]
 memo: "중복 의심: 스텁 → react-foundation-course 와 통합 검토"
 aliases:
   - devlog/study-notes/nextjs-learn

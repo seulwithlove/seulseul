@@ -3,7 +3,7 @@ created: 2025-10-18, 14:48
 updated: 2025-10-18T14:48
 modified: 2026-05-23, 16:08
 title: "TypeScript"
-tags: [typescript, study]
+tags: [typescript]
 aliases:
   - devlog/study-notes/typescript
 ---

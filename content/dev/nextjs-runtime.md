@@ -2,7 +2,7 @@
 created: 2025-10-14T16:38
 updated: 2025-12-01T22:18
 title: "nextjs-runtime"
-tags: [nextjs, backend, study]
+tags: [nextjs]
 aliases:
   - devlog/study-notes/nextjs-runtime
 ---

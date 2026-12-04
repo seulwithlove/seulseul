@@ -1,6 +1,6 @@
 ---
 title: "데이터분석 기초 공부 계획"
-tags: [study]
+tags: [sql]
 summary: "데이터분석 프로젝트를 시작하기 전 기초 공부 계획"
 created: 2024-04-24
 ---

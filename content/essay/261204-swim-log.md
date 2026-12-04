@@ -1,8 +1,7 @@
 ---
 title: 수영로그 - 261204
 created: 2026-12-04, 13:42
-tags:
-  - swim
+tags: [log]
 summary: 매일의 수영 기록
 project:
 draft: true

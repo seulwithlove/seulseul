@@ -8,6 +8,8 @@ import { htmlToJsx } from "../../util/jsx"
 import { i18n } from "../../i18n"
 import { ComponentChildren } from "preact"
 import { concatenateResources } from "../../util/resources"
+import portfolioStyle from "../styles/portfolio.scss"
+import { PostRow, postsOf, tagsOf } from "../portfolio"
 
 interface TagContentOptions {
   sort?: SortFn
@@ -108,26 +110,24 @@ export default ((opts?: Partial<TagContentOptions>) => {
         </div>
       )
     } else {
-      const pages = allPagesWithTag(tag)
-      const listProps = {
-        ...props,
-        allFiles: pages,
-      }
+      const pages = postsOf(allFiles, cfg).filter((p) => tagsOf(p).includes(tag))
 
       return (
         <div class="popover-hint">
           <article class={classes}>{content}</article>
           <div class="page-listing">
             <p>{i18n(cfg.locale).pages.tagContent.itemsUnderTag({ count: pages.length })}</p>
-            <div>
-              <PageList {...listProps} sort={options?.sort} />
-            </div>
+            <ul class="post-list">
+              {pages.map((page) => (
+                <PostRow page={page} from={slug} cfg={cfg} />
+              ))}
+            </ul>
           </div>
         </div>
       )
     }
   }
 
-  TagContent.css = concatenateResources(style, PageList.css)
+  TagContent.css = concatenateResources(style, PageList.css, portfolioStyle)
   return TagContent
 }) satisfies QuartzComponentConstructor

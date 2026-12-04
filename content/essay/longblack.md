@@ -3,7 +3,7 @@ created: 2025-12-22, 16:27
 updated: 2025-12-22T16:27
 modified: 2026-11-29, 16:49
 title: "롱블랙"
-tags: [writing, thinking]
+tags: [reading]
 aliases:
   - thinklog/longblack
 ---

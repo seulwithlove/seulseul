@@ -3,7 +3,7 @@ created: 2025-12-19, 15:11
 updated: 2025-12-19T15:11
 modified: 2026-11-29, 16:53
 title: "CPU 작동원리"
-tags: [cs, study]
+tags: [cs]
 memo: "중복 의심: computer-architecture 와 통합 검토"
 aliases:
   - devlog/study-notes/cpu-how-does-a-cpu-work

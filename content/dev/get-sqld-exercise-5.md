@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 실전문제 오답노트 - PART 1 - CH1. 데이터 모델링의 이해"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 5주차 공부 기록"
 created: 2024-05-23
 ---

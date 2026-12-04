@@ -1,6 +1,6 @@
 ---
 title: "임팩트닷커리어 커뮤니티 OT 후기"
-tags: [thinking]
+tags: [career]
 summary: "앞으로 임팩트닷커리어 커뮤니티 오리엔테이션을 참석하는 분들을 위한 생생한 참석 후기"
 created: 2026-11-29, 17:50
 modified: 2026-12-04, 13:13

@@ -1,6 +1,6 @@
 ---
 title: "노마드코더 React Native 101"
-tags: [react, trouble-shooting, study]
+tags: [react, trouble-shooting]
 summary: "Making React Native applications with Expo"
 created: 2024-08-24
 ---

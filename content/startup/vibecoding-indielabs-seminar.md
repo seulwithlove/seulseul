@@ -3,7 +3,7 @@ created: 2026-03-12, 17:28
 updated: 2025-10-14T17:02
 modified: 2026-05-23, 16:03
 title: "바이브코딩 - 조승래 대표"
-tags: [ai, startup]
+tags: [seminar]
 aliases:
   - buildlog/vibecoding-indielabs-seminar
 ---

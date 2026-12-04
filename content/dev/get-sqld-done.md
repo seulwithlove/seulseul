@@ -1,6 +1,6 @@
 ---
 title: "SQLD 자격증 합격 후기"
-tags: [backend, study]
+tags: [sql]
 summary: "대략 4주간의 SQLD 자격증 준비 기간과 시험 후기"
 created: 2024-06-22
 ---

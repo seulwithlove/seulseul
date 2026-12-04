@@ -1,6 +1,6 @@
 ---
 title: "무슨서점 - 읽단쓰기클럽 2월 모임 1"
-tags: [writing, thinking]
+tags: [reading]
 summary: "읽고 일단 쓰는 모임"
 created: 2026-11-29, 17:50
 modified: 2026-12-04, 13:13

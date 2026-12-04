@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 PART 2 - CH3. 관리구문"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 4주차 공부 기록"
 created: 2024-05-17
 ---

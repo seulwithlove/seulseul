@@ -1,6 +1,6 @@
 ---
 title: "SQLD 공부 PART 2 - CH1. SQL 기본 (1)"
-tags: [backend, study]
+tags: [sql]
 summary: "SQLD 2주차 공부 기록 2"
 created: 2024-04-30
 ---

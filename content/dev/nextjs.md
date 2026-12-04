@@ -2,7 +2,7 @@
 created: 2025-10-10T18:08
 updated: 2025-12-01T22:22
 title: "Next.js"
-tags: [react, nextjs, study]
+tags: [nextjs]
 aliases:
   - devlog/study-notes/nextjs
 ---

@@ -3,7 +3,7 @@ import readingTime from "reading-time";
 import { i18n } from "../i18n";
 import { classNames } from "../util/lang";
 import { Date as DateComponent } from "./Date";
-import { isPost, topicOf } from "./portfolio";
+import { TagLinks, isPost, tagsOf, topicOf } from "./portfolio";
 import style from "./styles/contentMeta.scss";
 import type { QuartzComponentConstructor, QuartzComponentProps } from "./types";
 
@@ -59,6 +59,10 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
 			// 글은 날짜 뒤에 분야 표시
 			if (isPost(fileData)) {
 				segments.push(<span>{topicOf(fileData)}</span>);
+				const tags = tagsOf(fileData);
+				if (tags.length > 0) {
+					segments.push(<TagLinks tags={tags} from={fileData.slug!} />);
+				}
 			}
 
 			// Display reading time if enabled

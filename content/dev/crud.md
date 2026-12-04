@@ -3,7 +3,7 @@ created: 2025-12-02, 10:29
 updated: 2025-12-02T10:29
 modified: 2026-05-23, 16:05
 title: "CRUD 에서 중요한 포인트는 뭘까?"
-tags: [backend, study]
+tags: [sql, backend]
 aliases:
   - devlog/study-notes/crud
 ---

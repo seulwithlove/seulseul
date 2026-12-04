@@ -2,7 +2,7 @@
 created: 2025-10-14T16:38
 updated: 2025-12-06T11:51
 title: "데이터 data"
-tags: [cs, study]
+tags: [cs]
 aliases:
   - devlog/study-notes/data
 ---

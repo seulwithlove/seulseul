@@ -3,7 +3,7 @@ created: 2025-10-14, 17:03
 updated: 2025-10-14T17:03
 modified: 2026-03-12, 17:18
 title: "AI Ethics Study Note #1 - 외로움과 챗봇"
-tags: [ai, thinking]
+tags: [relationship]
 aliases:
   - buildlog/ai-is-about-to-solve-loneliness
 ---

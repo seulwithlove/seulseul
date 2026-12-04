@@ -3,7 +3,7 @@ created: 2025-12-01, 22:25
 updated: 2025-12-01T22:25
 modified: 2026-05-23, 16:08
 title: "Next.js Server Action"
-tags: [react, nextjs, study]
+tags: [nextjs]
 aliases:
   - devlog/study-notes/nextjs-server-action
 ---

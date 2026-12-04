@@ -3,7 +3,7 @@ created: 2025-12-06, 11:01
 updated: 2025-12-06T11:01
 modified: 2026-05-23, 16:08
 title: "명령어 Instruction"
-tags: [cs, study]
+tags: [cs]
 aliases:
   - devlog/study-notes/instruction
 ---

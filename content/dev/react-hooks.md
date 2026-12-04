@@ -2,7 +2,7 @@
 created: 2026-10-27, 12:54
 updated: 2025-11-14T16:52
 title: "React hooks"
-tags: [react, study]
+tags: [react]
 memo: "중복 의심: react 와 hooks 내용 겹침 → 통합 또는 상호 링크 검토"
 aliases:
   - devlog/study-notes/react-hooks

@@ -3,7 +3,7 @@ created: 2026-03-12, 17:28
 updated: 2025-12-28T22:51
 modified: 2026-03-12, 17:29
 title: "Vercel로 프로젝트 배포 중 생긴 에러상황들"
-tags: [nextjs, backend, trouble-shooting, study]
+tags: [nextjs, trouble-shooting]
 aliases:
   - devlog/study-notes/vercel-deploy-nextjs
 ---

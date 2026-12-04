@@ -3,7 +3,7 @@ created: 2025-10-14, 17:03
 updated: 2025-10-14T17:03
 modified: 2026-05-23, 16:04
 title: "headers was called outside a request scope"
-tags: [nextjs, backend, trouble-shooting, study]
+tags: [nextjs, trouble-shooting]
 memo: "관련 노트: auth-js 와 NextAuth 주제 겹침 → 통합 또는 상호 링크 검토"
 aliases:
   - devlog/study-notes/nextauth-server-action

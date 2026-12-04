@@ -3,7 +3,7 @@ created: 2025-11-30, 22:51
 updated: 2025-11-30T22:51
 modified: 2026-05-23, 16:08
 title: "React Foundations"
-tags: [react, frontend, study]
+tags: [react]
 memo: "중복 의심: nextjs-learn(스텁)과 통합 검토"
 aliases:
   - devlog/study-notes/react-foundation-course

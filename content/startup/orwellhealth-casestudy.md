@@ -3,7 +3,7 @@ created: 2026-03-12, 17:23
 updated: 2025-10-14T17:01
 modified: 2026-05-23, 16:03
 title: "멘탈케어 스타트업 이야기"
-tags: [startup]
+tags: [case-study]
 aliases:
   - buildlog/orwellhealth-casestudy
 ---

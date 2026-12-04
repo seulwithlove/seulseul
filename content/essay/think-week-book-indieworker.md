@@ -1,8 +1,8 @@
 ---
 title: "인디워커, 이제 나를 위해 일합니다"
-tags: [writing, thinking]
+tags: [reading]
 summary: "생각주간 첫번째 책 '인디워커'를 읽고 정리"
-created: 2024-10-02
+created: 2026-11-29, 17:50
 ---
 
 > 10/1 ~ 10/5 까지 Think Week 생각주간을 갖고 책과 팟캐스트 등에서 영감을 얻고, 깊이 생각하고, 정리

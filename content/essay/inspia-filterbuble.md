@@ -3,7 +3,7 @@ created: 2025-10-14, 17:03
 updated: 2025-10-14T17:03
 modified: 2026-11-29, 16:49
 title: "인스피아 - 진짜로 필터버블이 문제인가?"
-tags: [thinking]
+tags: [reading]
 aliases:
   - thinklog/inspia-filterbuble
 ---

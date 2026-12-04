@@ -1,10 +1,7 @@
 ---
 title: E-Book 리더기 부품 구입
 created: 2026-12-04, 13:29
-tags:
-  - hardware
-  - dev
-  - study
+tags: [hardware]
 summary: 내 손으로 E-Book 리더기 만들기 첫단계
 project: esp32-ebook-reader
 draft: true
