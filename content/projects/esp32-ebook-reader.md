@@ -1,13 +1,14 @@
 ---
-title: ESP32 모듈 - Ebook 리더기
+title: ESP32 모듈 - Ebook 리더기 제작
 tags:
   - hardware
-period:
+period: "2026.12"
 role:
-stack: []
+stack:
+  - esp32
 github:
 demo:
-summary:
+summary: 내 손으로 EBook 리더기 만들기
 created: 2026-12-04, 13:28
 draft: true
 ---
