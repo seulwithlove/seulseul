@@ -17,7 +17,7 @@ const config: QuartzConfig = {
 			provider: "google",
 			tagId: "G-JCPJE428HJ",
 		},
-		locale: "en-GB",
+		locale: "ko-KR",
 		baseUrl: "seulwithlove.github.io/seulseul",
 		ignorePatterns: ["private", "templates", ".obsidian", "excalidraw/**", "temp"],
 		defaultDateType: "created",

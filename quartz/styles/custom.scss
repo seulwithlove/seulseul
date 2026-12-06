@@ -91,7 +91,7 @@ body {
       display: none;
     }
     & footer {
-      margin-top: 3rem;
+      margin-top: 5rem;
     }
   }
 }
@@ -278,6 +278,56 @@ footer a {
     left: calc(50% - #{$half-group} + #{$column} + #{$toc-gap});
     width: $toc;
     max-height: calc(100vh - 11rem);
+  }
+}
+
+// 목차 디자인 (blog.ohsemin.com): 작은 글씨, 현재 항목만 진하게, 테두리 X, 스크롤 시에만 scrollbar
+.toc {
+  border: none;
+  button.toc-header {
+    border: none;
+    outline: none;
+    h3 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gray);
+    }
+    .fold {
+      display: none;
+    }
+  }
+  ul.toc-content.overflow {
+    margin-top: 1rem;
+    border: none;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+    &.scrolling {
+      scrollbar-color: var(--gray) transparent;
+    }
+    &::-webkit-scrollbar {
+      width: 6px;
+    }
+    &::-webkit-scrollbar-thumb {
+      background: transparent;
+      border-radius: 3px;
+    }
+    &.scrolling::-webkit-scrollbar-thumb {
+      background: var(--gray);
+    }
+    & > li > a {
+      font-size: 0.85rem;
+      font-weight: 400;
+      line-height: 2;
+      color: var(--gray);
+      opacity: 1;
+      &.in-view {
+        opacity: 1;
+      }
+    }
+    & > li > a.active {
+      color: var(--dark);
+      font-weight: 600;
+    }
   }
 }
 

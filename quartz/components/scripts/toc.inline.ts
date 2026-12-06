@@ -34,8 +34,45 @@ function setupToc() {
   }
 }
 
+function updateActive() {
+  const headers = Array.from(
+    document.querySelectorAll<HTMLElement>(
+      "article h1[id], article h2[id], article h3[id], article h4[id]",
+    ),
+  )
+  const links = document.querySelectorAll<HTMLElement>(".toc a[data-for]")
+  if (links.length === 0) return
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4
+  const tocSlugs = new Set(Array.from(links, (a) => a.dataset.for))
+  const tracked = headers.filter((h) => tocSlugs.has(h.id))
+  let current = tracked[0]
+  for (const h of tracked) {
+    if (h.getBoundingClientRect().top <= 140) current = h
+  }
+  if (atBottom && tracked.length > 0) current = tracked[tracked.length - 1]
+  links.forEach((a) => a.classList.toggle("active", !!current && a.dataset.for === current.id))
+}
+
+function setupTocScroll() {
+  updateActive()
+  window.addEventListener("scroll", updateActive, { passive: true })
+  window.addCleanup(() => window.removeEventListener("scroll", updateActive))
+
+  const list = document.querySelector<HTMLElement>(".toc ul.toc-content")
+  if (!list) return
+  let timer: number | undefined
+  const onScroll = () => {
+    list.classList.add("scrolling")
+    window.clearTimeout(timer)
+    timer = window.setTimeout(() => list.classList.remove("scrolling"), 800)
+  }
+  list.addEventListener("scroll", onScroll, { passive: true })
+  window.addCleanup(() => list.removeEventListener("scroll", onScroll))
+}
+
 document.addEventListener("nav", () => {
   setupToc()
+  setupTocScroll()
 
   // update toc entry highlighting
   observer.disconnect()
