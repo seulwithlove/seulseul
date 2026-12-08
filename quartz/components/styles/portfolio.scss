@@ -52,8 +52,30 @@ ul.post-list {
   }
 }
 
-.related-posts h2 {
-  margin-bottom: 0;
+// 관련 글: 참고용으로 작게
+.related-posts {
+  margin-top: 6rem;
+  margin-bottom: 2rem;
+
+  h2 {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--gray);
+    border-bottom: none;
+  }
+  ul.related-list {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+    li {
+      margin: 0.2rem 0;
+    }
+    a.internal {
+      padding: 0;
+      background: none;
+    }
+  }
 }
 
 p.post-summary {

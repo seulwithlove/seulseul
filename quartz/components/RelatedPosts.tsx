@@ -1,6 +1,7 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import portfolioStyle from "./styles/portfolio.scss"
-import { PostRow, isProject, postsOf } from "./portfolio"
+import { isProject, postsOf } from "./portfolio"
+import { resolveRelative } from "../util/path"
 
 /** 프로젝트 페이지 하단: frontmatter `project: <프로젝트 파일명>` 이 지정된 글을 자동 나열 */
 const RelatedPosts: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzComponentProps) => {
@@ -11,9 +12,17 @@ const RelatedPosts: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompon
   return (
     <div class="related-posts">
       <h2>관련 글</h2>
-      <ul class="post-list">
+      <ul class="related-list">
         {related.map((page) => (
-          <PostRow page={page} from={fileData.slug!} cfg={cfg} />
+          <li>
+            <a
+              href={resolveRelative(fileData.slug!, page.slug!)}
+              class="internal"
+              data-no-popover="true"
+            >
+              {page.frontmatter?.title}
+            </a>
+          </li>
         ))}
       </ul>
     </div>

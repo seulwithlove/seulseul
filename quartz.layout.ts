@@ -13,7 +13,7 @@ export const sharedPageComponents: SharedLayout = {
 	head: Component.Head(),
 	header: [],
 	// 프로젝트 페이지의 '관련 글' (해당 페이지가 아니면 아무것도 그리지 않음)
-	afterBody: [Component.RelatedPosts()],
+	afterBody: [Component.RelatedPosts(), Component.BackToTop()],
 	footer: Component.Footer({
 		links: {
 			GitHub: "https://github.com/seulwithlove",
