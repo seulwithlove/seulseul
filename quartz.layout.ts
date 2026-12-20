@@ -36,6 +36,7 @@ export const defaultContentPageLayout: PageLayout = {
 			}),
 			condition: (page) => page.fileData.slug !== "index",
 		}),
+		Component.BookMeta(),
 		Component.PostSummary(),
 		Component.ProjectMeta(),
 	],

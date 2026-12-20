@@ -4,8 +4,14 @@ created: 2026-12-04, 14:28
 tags:
   - book
   - reading
-summary: <스케일링 시대> 를 읽고 나눈 두번째 모임 기록
 project:
+book: 스케일링 시대 - 스케일링 법칙이 AGI의 탄생으로 이어질 것인가
+author: 드와르케시 파텔, 개빈 리치(엮음)
+translator: 노승영 (해제 한운희)
+publisher: 인사이트
+range: 5-8장, 부록:해제
+read: 2026.11 ~ 2026.12.11
+summary: <스케일링 시대> 를 읽고 나눈 두번째 모임 기록
 draft: false
 ---
 <!-- tags: 1~2개. cs, sql, frontend, backend, react, nextjs, typescript, hardware, tooling, trouble-shooting, relationship, case-study, seminar, reading, retrospect, career, log (목록: keywords.config.ts) -->
@@ -13,13 +19,6 @@ draft: false
 <!-- project: 관련 프로젝트 파일명 (예: kniitter) / summary: 목록·검색에 쓸 한 줄 요약 (둘 다 선택) -->
 
 ---
-# 스케일링 시대 : 스케일링 법칙이 AGI의 탄생으로 이어질 것인가 
-드와르케시 파텔 저자(글) | 개빈 리치(Gavin Leech 엮음
-노승영 번역 | 한운희 해제
-
-
->  5-8장, 부록 해제 읽고 모임
-
 
 - AI가 존재한다고 말할수 있을지, 앞으로 우리는 앞으로의 AI 시대에 어떤 태도와 생각을 가져야할지, 어떤 행동이 필요할지, 스케일링의 시대라고 말하는 이들이 전제하는 'Scaling Law'를 따르는 지능을 "지능"이라고 말할수 있을지 등 여러 질문을 던지고 이야기를 나누었다. 
 

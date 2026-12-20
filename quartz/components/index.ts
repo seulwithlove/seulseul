@@ -28,6 +28,7 @@ import SiteFolderContent from "./pages/SiteFolderContent"
 import SiteNav from "./SiteNav"
 import PostSummary from "./PostSummary"
 import ProjectMeta from "./ProjectMeta"
+import BookMeta from "./BookMeta"
 import RelatedPosts from "./RelatedPosts"
 
 export {
@@ -61,5 +62,6 @@ export {
   SiteNav,
   PostSummary,
   ProjectMeta,
+  BookMeta,
   RelatedPosts,
 }
