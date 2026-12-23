@@ -2,7 +2,7 @@
 title: "SQLD 공부 PART 2 - CH2. SQL 활용"
 tags: [sql]
 summary: "SQLD 4주차 공부 기록"
-created: 2026-12-04, 14:28
+created: 2026-11-29, 17:48
 ---
 
 # SQLD - Week 4 - Part2 - CH2. SQL 활용

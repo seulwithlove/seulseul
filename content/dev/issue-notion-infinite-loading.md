@@ -1,6 +1,6 @@
 ---
 title: 노션 웹페이지 무한 로딩 이슈 기반 웹 동작 공부
-created: 2026-12-04, 14:28
+created: 2026-12-20, 15:42
 tags:
   - trouble-shooting
 summary: 이슈 기반으로 웹페이지 로직 이해

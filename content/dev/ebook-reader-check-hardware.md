@@ -1,6 +1,6 @@
 ---
 title: "[EBook 리더기] - 2. 부품 확인"
-created: 2026-12-22, 14:28
+created: 2026-12-22, 17:03
 tags:
   - hardware
 summary: 알리익스프레스에서 배송받은 부품 점검

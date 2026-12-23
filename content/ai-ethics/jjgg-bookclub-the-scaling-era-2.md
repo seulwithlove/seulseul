@@ -1,6 +1,6 @@
 ---
 title: 잠재공간 책모임 2 - 스케일링 시대
-created: 2026-12-04, 14:28
+created: 2026-12-20, 15:42
 tags:
   - book
   - reading
@@ -14,7 +14,7 @@ read: 2026.11 ~ 2026.12.11
 summary: <스케일링 시대> 를 읽고 나눈 두번째 모임 기록
 draft: false
 ---
-<!-- tags: 1~2개. cs, sql, frontend, backend, react, nextjs, typescript, hardware, tooling, trouble-shooting, relationship, case-study, seminar, reading, retrospect, career, log (목록: keywords.config.ts) -->
+<!-- tags: 1~2개. cs, sql, frontend, backend, react, nextjs, typescript, hardware, tooling, trouble-shooting, relationship, case-study, seminar, reading, rejjtrospect, career, log (목록: keywords.config.ts) -->
 <!-- 저장 위치: dev/ · ai-ethics/ · essay/ 중 하나 (하위 폴더 X) -->
 <!-- project: 관련 프로젝트 파일명 (예: kniitter) / summary: 목록·검색에 쓸 한 줄 요약 (둘 다 선택) -->
 
