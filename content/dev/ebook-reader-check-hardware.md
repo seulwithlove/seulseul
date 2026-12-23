@@ -5,7 +5,7 @@ tags:
   - hardware
 summary: 알리익스프레스에서 배송받은 부품 점검
 project: esp32-ebook-reader
-draft: true
+draft: false
 ---
 <!-- tags: 1~2개. cs, sql, frontend, backend, react, nextjs, typescript, hardware, tooling, trouble-shooting, relationship, case-study, seminar, reading, retrospect, career, log (목록: keywords.config.ts) -->
 <!-- 저장 위치: dev/ · ai-ethics/ · essay/ 중 하나 (하위 폴더 X) -->
